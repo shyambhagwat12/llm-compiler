@@ -1,0 +1,254 @@
+[Page 1] ENDOCRINE PHYSIOLOGY — INSULIN, GLUCAGON & GLUCOSE REGULATION
+
+Normal fasting blood glucose is maintained between 70-100 mg/dL (3.9-5.6 mmol/L)
+through the coordinated action of hormones produced by the pancreatic islets of
+Langerhans. Disruption of this system underlies diabetes mellitus.
+
+THE PANCREATIC ISLETS OF LANGERHANS
+
+The endocrine pancreas comprises ~1-2% of total pancreatic mass. Each islet contains:
+  - BETA CELLS (β-cells): ~60-70% of islet mass. Produce INSULIN and amylin.
+  - ALPHA CELLS (α-cells): ~20-30% of islet mass. Produce GLUCAGON.
+  - DELTA CELLS (δ-cells): ~5-10% of islet mass. Produce SOMATOSTATIN,
+    which inhibits both insulin and glucagon secretion (paracrine regulation).
+  - PP CELLS (F cells): ~1-2%. Produce PANCREATIC POLYPEPTIDE.
+
+Critical distinction: Beta cells produce insulin. Alpha cells produce glucagon.
+These are different cell types with different secretory products. They are NOT
+the same cell producing different hormones under different conditions.
+
+INSULIN SECRETION — THE GLUCOSE SENSOR MECHANISM
+Beta cells detect blood glucose through a biochemical cascade:
+  1. Glucose enters via GLUT2 transporters (proportional to blood concentration)
+  2. GLUCOKINASE phosphorylates glucose (rate-limiting step; the "glucose sensor")
+  3. Glucose metabolism increases intracellular ATP/ADP ratio
+  4. ATP closes ATP-SENSITIVE K+ CHANNELS (KATP channels)
+  5. Membrane depolarization opens VOLTAGE-GATED Ca2+ CHANNELS
+  6. Ca2+ influx triggers exocytosis of insulin-containing secretory granules
+
+This is a graded response, NOT an all-or-nothing event. Sulfonylurea drugs close
+KATP channels directly, bypassing glucose sensing — which is why they can cause
+hypoglycemia even at low blood glucose.
+
+Clinical note: C-peptide is cleaved from proinsulin and co-secreted with insulin
+in equimolar amounts. It is used clinically to measure endogenous insulin production.
+Exogenous insulin does NOT produce C-peptide.
+
+[Page 2] INSULIN MECHANISM OF ACTION
+
+Insulin binds the INSULIN RECEPTOR, a receptor tyrosine kinase (RTK). The signal
+cascade: receptor autophosphorylation → IRS-1/IRS-2 recruitment → PI3K activation
+→ PIP3 → AKT activation. AKT mediates most metabolic effects.
+
+KEY METABOLIC EFFECTS OF INSULIN:
+
+1. GLUT4 TRANSLOCATION (muscle and adipose tissue)
+   AKT triggers translocation of GLUT4 vesicles to the cell membrane, allowing
+   glucose entry. This is the PRIMARY mechanism for lowering blood glucose.
+   Important: the liver uses GLUT2, NOT GLUT4. Hepatic glucose uptake is NOT
+   dependent on insulin-mediated transporter translocation. Insulin regulates
+   liver metabolism through enzyme activation, not transport.
+
+2. GLYCOGENESIS (liver and muscle)
+   Insulin activates GLYCOGEN SYNTHASE and inactivates GLYCOGEN PHOSPHORYLASE.
+   Net effect: glucose stored as glycogen. Liver glycogen is a glucose reservoir
+   for the whole body; muscle glycogen is used locally only (muscle lacks
+   glucose-6-phosphatase and CANNOT export free glucose).
+
+3. LIPOGENESIS (liver and adipose tissue)
+   Insulin activates acetyl-CoA carboxylase (fatty acid synthesis), activates
+   lipoprotein lipase, and INHIBITS hormone-sensitive lipase (decreases lipolysis).
+
+4. PROTEIN SYNTHESIS — stimulates amino acid uptake, activates mTOR pathway.
+
+5. OTHER — promotes K+ uptake into cells; suppresses hepatic glucose output.
+
+[Page 3] GLUCAGON — MECHANISM AND EFFECTS
+
+Glucagon is a 29-amino-acid peptide from alpha cells, derived from proglucagon
+(also the precursor for GLP-1 in intestinal L-cells).
+
+Glucagon secretion is stimulated by: low blood glucose, amino acids (arginine,
+alanine), sympathetic activation (epinephrine), cortisol.
+Glucagon secretion is inhibited by: high blood glucose, insulin, somatostatin, GLP-1.
+
+Glucagon acts on HEPATOCYTES via the GLUCAGON RECEPTOR (GPCR → Gs → adenylyl
+cyclase → cAMP → PROTEIN KINASE A).
+
+Critical point: Glucagon raises blood glucose through its OWN direct actions on
+liver metabolism. It does NOT work by "blocking" or "inhibiting" insulin. Both
+hormones have independent signaling pathways. Both can be active simultaneously —
+the metabolic outcome depends on their RATIO.
+
+KEY METABOLIC EFFECTS OF GLUCAGON:
+
+1. GLYCOGENOLYSIS (liver) — PKA activates phosphorylase kinase → glycogen
+   phosphorylase → glucose release. Rapid response (minutes). Liver has
+   glucose-6-phosphatase to export free glucose; muscle does NOT.
+
+2. GLUCONEOGENESIS (liver) — PKA activates CREB → induces PEPCK and glucose-6-
+   phosphatase. Uses amino acids and glycerol as substrates. Inhibits pyruvate
+   kinase. Sustained response (hours).
+
+3. KETOGENESIS (liver) — during prolonged fasting, promotes fatty acid oxidation
+   → ketone bodies (acetoacetate, beta-hydroxybutyrate) as brain fuel.
+
+4. LIPOLYSIS — glucagon has only a modest direct effect. The major lipolytic
+   signal during fasting is decreased insulin, NOT increased glucagon.
+
+[Page 4] BLOOD GLUCOSE HOMEOSTASIS — FED VS FASTING STATE
+
+FED STATE (postprandial):
+  - Rising glucose → insulin secretion, glucagon suppression
+  - Incretins (GLP-1, GIP) amplify insulin release — oral glucose produces MORE
+    insulin than equivalent IV glucose (the "incretin effect")
+  - High insulin:glucagon ratio → ANABOLISM: GLUT4 uptake, glycogenesis,
+    lipogenesis, protein synthesis, suppressed hepatic glucose output
+
+EARLY FASTING (4-16 hours):
+  - Insulin falls, glucagon rises
+  - Low insulin:glucagon ratio → CATABOLISM: hepatic glycogenolysis (primary
+    glucose source for ~12 hours), then increasing gluconeogenesis
+  - Lipolysis rises → muscle switches to fatty acid oxidation (glucose sparing)
+
+PROLONGED FASTING (>24 hours):
+  - Glycogen depleted; gluconeogenesis is sole glucose source
+    Substrates: lactate (Cori cycle), alanine (glucose-alanine cycle), glycerol
+  - Ketogenesis accelerates; brain adapts to ketone bodies (glucose requirement
+    drops from ~120 g/day to ~40 g/day)
+
+THE COUNTER-REGULATORY HORMONES
+These hormones oppose insulin and raise blood glucose:
+
+  1. GLUCAGON — first-line defense. Rapid hepatic glycogenolysis + gluconeogenesis.
+
+  2. EPINEPHRINE (adrenal medulla) — rapid response. Stimulates hepatic
+     glycogenolysis (beta-2 receptors), lipolysis (beta-3), inhibits insulin
+     secretion (alpha-2 on beta cells). Causes hypoglycemia symptoms: tremor,
+     tachycardia, sweating.
+
+  3. CORTISOL (adrenal cortex, zona fasciculata) — slow onset, sustained.
+     Induces PEPCK (gluconeogenesis), causes peripheral insulin resistance
+     (decreases GLUT4 translocation), stimulates protein catabolism and lipolysis.
+
+  4. GROWTH HORMONE (anterior pituitary) — slow onset. Causes insulin resistance,
+     stimulates lipolysis, reduces muscle glucose utilization. Glucose-sparing.
+
+[Page 5] DIABETES MELLITUS — PATHOPHYSIOLOGY
+
+TYPE 1 DIABETES (T1DM)
+Etiology: AUTOIMMUNE DESTRUCTION of beta cells (CD8+ T-cells). Autoantibodies:
+anti-GAD65, anti-insulin, anti-IA-2, anti-ZnT8. HLA-DR3/DR4 association.
+Results in ABSOLUTE insulin deficiency.
+
+Pathophysiology:
+  - Symptoms appear when ~80-90% of beta cells are destroyed
+  - No insulin → no GLUT4 translocation → hyperglycemia
+  - No insulin → unsuppressed glucagon → increased hepatic glucose output
+  - No insulin → uncontrolled lipolysis → ketogenesis → DKA
+  - C-peptide: LOW or UNDETECTABLE
+
+Key features: requires exogenous insulin for survival, prone to DKA, typically
+lean, relatively acute onset, NOT primarily caused by insulin resistance.
+
+TYPE 2 DIABETES (T2DM)
+Etiology: INSULIN RESISTANCE + PROGRESSIVE BETA CELL DYSFUNCTION. Major risk
+factors: obesity (especially visceral), inactivity, age. ~90-95% of all diabetes.
+
+Pathophysiology (DeFronzo's "Ominous Octet"):
+  1. Muscle insulin resistance — impaired GLUT4 translocation
+  2. Hepatic insulin resistance — failure to suppress glucose output
+  3. Beta cell dysfunction — initial compensation (hyperinsulinemia), then failure
+     (glucotoxicity, lipotoxicity, amyloid, ER stress)
+  4. Adipose dysfunction — increased lipolysis, lipotoxicity
+  5. Reduced incretin effect
+  6. Inappropriate glucagon secretion despite hyperglycemia
+  7. Increased renal glucose reabsorption (upregulated SGLT2)
+  8. Central insulin resistance (impaired appetite regulation)
+
+Key features: RELATIVE insulin deficiency (not absolute, at least initially),
+gradual onset, prone to HHS over DKA, associated with obesity, C-peptide
+initially NORMAL or ELEVATED. Can progress to requiring insulin.
+
+[Page 6] INSULIN RESISTANCE — MOLECULAR MECHANISMS
+
+Insulin resistance = subnormal response to a given insulin concentration. The
+defect is POST-RECEPTOR (insulin binds normally; signaling is impaired).
+
+1. SERINE PHOSPHORYLATION OF IRS — inflammatory kinases (JNK, IKKβ, PKC-θ)
+   phosphorylate IRS on serine residues (instead of tyrosine), blocking signal
+   transduction. Major link between inflammation and insulin resistance.
+
+2. LIPID METABOLITES — diacylglycerol and ceramides activate PKC-θ (muscle) and
+   PKC-ε (liver), which serine-phosphorylate IRS. Explains why visceral obesity
+   causes resistance.
+
+3. CHRONIC INFLAMMATION — expanded adipose secretes TNF-α, IL-6; macrophage
+   infiltration activates JNK/IKKβ. Not the same as acute infection.
+
+4. ER STRESS — nutrient excess triggers unfolded protein response → JNK activation.
+
+5. DECREASED GLUT4 EXPRESSION in adipose tissue under chronic resistance.
+
+Insulin resistance does NOT mean receptors are missing. The dose-response curve is
+shifted right. Beta cells compensate with hyperinsulinemia until they cannot.
+
+[Page 7] COMMON MISCONCEPTIONS IN GLUCOSE REGULATION
+
+MISCONCEPTION 1: "Glucagon raises blood sugar by blocking insulin."
+CORRECT: Glucagon has its own pathway (GPCR → cAMP → PKA) directly activating
+glycogenolysis and gluconeogenesis. It does not inhibit the insulin receptor.
+
+MISCONCEPTION 2: "Type 1 is mild/childhood; Type 2 is the severe one."
+CORRECT: T1DM is immediately life-threatening without insulin. T2DM causes severe
+long-term complications. Neither is mild. Both can occur at any age.
+
+MISCONCEPTION 3: "In Type 2, beta cells don't make insulin."
+CORRECT: In early T2DM, beta cells make MORE insulin (hyperinsulinemia). The
+primary defect is insulin resistance. Beta cell failure comes later.
+
+MISCONCEPTION 4: "Insulin pushes glucose into ALL cells via GLUT4."
+CORRECT: GLUT4 is in muscle and adipose only. Liver uses GLUT2 (insulin-
+independent transport). Brain uses GLUT1/GLUT3 (insulin-independent).
+
+MISCONCEPTION 5: "Alpha cells make insulin, beta cells make glucagon."
+CORRECT: Reversed. BETA = insulin. ALPHA = glucagon.
+
+MISCONCEPTION 6: "Glucagon only matters in diabetes."
+CORRECT: Glucagon is the primary defense against hypoglycemia in ALL people.
+
+MISCONCEPTION 7: "Insulin resistance = missing or broken receptors."
+CORRECT: Receptors are present and bind insulin normally. The defect is in
+post-receptor signaling (serine phosphorylation of IRS by inflammatory kinases).
+
+MISCONCEPTION 8: "Counter-regulatory hormones all work the same way."
+CORRECT: Each has distinct mechanisms and time courses — glucagon (minutes),
+epinephrine (seconds), cortisol (hours), growth hormone (hours).
+
+[Page 8] CLINICAL CORRELATIONS
+
+DIABETIC KETOACIDOSIS (DKA) — primarily Type 1
+  Absolute insulin deficiency → uncontrolled lipolysis → ketone bodies →
+  metabolic acidosis (high anion gap). Treatment: IV insulin, fluids, K+.
+
+HYPEROSMOLAR HYPERGLYCEMIC STATE (HHS) — primarily Type 2
+  Enough insulin to prevent ketosis, not enough to prevent hyperglycemia.
+  Severe hyperglycemia (>600 mg/dL), hyperosmolality, no significant ketosis.
+
+KEY DRUG CLASSES:
+  - METFORMIN: reduces hepatic gluconeogenesis (AMPK). First-line T2DM. No hypoglycemia.
+  - SULFONYLUREAS: close KATP channels → insulin release. CAN cause hypoglycemia.
+  - GLP-1 AGONISTS (semaglutide): glucose-dependent insulin secretion, suppress
+    glucagon, slow gastric emptying.
+  - SGLT2 INHIBITORS (empagliflozin): block renal glucose reabsorption.
+  - THIAZOLIDINEDIONES (pioglitazone): PPARγ agonists, improve insulin sensitivity.
+  - INSULIN THERAPY: required for T1DM; used in advanced T2DM.
+
+SUMMARY
+
+Blood glucose homeostasis depends on the balance between insulin (the only hormone
+that LOWERS glucose) and counter-regulatory hormones that RAISE it. Beta cells
+sense rising glucose and release insulin; alpha cells sense falling glucose and
+release glucagon. Diabetes represents failure of this system — autoimmune beta cell
+destruction (Type 1) or insulin resistance with progressive beta cell exhaustion
+(Type 2).

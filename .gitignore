@@ -1,0 +1,49 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+
+# Compilation outputs
+artifact/
+dataset/
+runs/
+gepa_runs/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
+# Misc output
+out/
+out-pipeline/
+artifact-reactive-backup/
+analyze_latency.py
+
+# Node (sandbox runtime)
+package.json
+package-lock.json
+
+# Loose test/workspace files in root
+doc.txt
+student.txt
+student_*.txt
+misconception_rules.md
+
+# Loose workspace files copied to root during hydration
+/doc_*.txt
+/micro_learnings.md
+/summaries.md
+/seed_prompt.txt
+/filter_prompt.txt
+/README_synthesis.md

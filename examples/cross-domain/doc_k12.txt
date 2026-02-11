@@ -1,0 +1,66 @@
+[Chapter 5] PHOTOSYNTHESIS AND CELLULAR RESPIRATION
+
+PHOTOSYNTHESIS (occurs in chloroplasts)
+
+Photosynthesis converts light energy into chemical energy stored in glucose.
+It occurs in TWO stages inside chloroplasts:
+
+Stage 1: LIGHT-DEPENDENT REACTIONS (in thylakoid membranes)
+  - Chlorophyll absorbs sunlight (mainly red and blue wavelengths)
+  - Water molecules are SPLIT (photolysis): 2H₂O → 4H⁺ + 4e⁻ + O₂
+  - The OXYGEN we breathe comes from splitting water, NOT from CO₂
+  - Energy is used to make ATP and NADPH (energy carriers)
+
+Stage 2: CALVIN CYCLE (in the stroma)
+  - CO₂ from the air is FIXED (attached to an organic molecule) by
+    the enzyme RuBisCO
+  - Uses ATP and NADPH from the light reactions
+  - Produces G3P (glyceraldehyde-3-phosphate), which is used to make glucose
+  - Does NOT require light directly (but depends on light reaction products)
+
+Overall equation:
+  6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂
+
+[Chapter 6] CELLULAR RESPIRATION (occurs in mitochondria)
+
+Cellular respiration breaks down glucose to release energy as ATP.
+It occurs in THREE stages:
+
+Stage 1: GLYCOLYSIS (in the cytoplasm, NOT in mitochondria)
+  - Splits one glucose (6C) into two pyruvate molecules (3C each)
+  - Produces: 2 ATP (net) + 2 NADH
+  - Does NOT require oxygen (anaerobic)
+
+Stage 2: KREBS CYCLE / CITRIC ACID CYCLE (in the mitochondrial matrix)
+  - Pyruvate is first converted to acetyl-CoA (releases 1 CO₂)
+  - Acetyl-CoA enters the cycle, is completely oxidized
+  - Per glucose: produces 2 ATP + 8 NADH + 2 FADH₂ + 4 CO₂
+  - The CO₂ you exhale comes from THIS stage (and pyruvate oxidation)
+
+Stage 3: ELECTRON TRANSPORT CHAIN (on inner mitochondrial membrane)
+  - NADH and FADH₂ donate electrons to the chain
+  - Electrons pass through protein complexes, releasing energy
+  - Energy is used to pump H⁺ ions across the membrane (chemiosmosis)
+  - H⁺ flows back through ATP synthase → produces ~34 ATP
+  - OXYGEN is the final electron acceptor (combines with H⁺ to form water)
+  - Without oxygen, the ETC stops → cell switches to fermentation
+
+TOTAL ATP from one glucose: ~36-38 ATP
+  - Glycolysis: 2 ATP
+  - Krebs cycle: 2 ATP
+  - Electron transport chain: ~34 ATP
+
+[Chapter 7] COMPARING THE TWO PROCESSES
+
+PHOTOSYNTHESIS vs CELLULAR RESPIRATION:
+  - Photo: CO₂ + H₂O → glucose + O₂ (stores energy)
+  - Resp: glucose + O₂ → CO₂ + H₂O (releases energy)
+  - They are roughly REVERSE reactions
+  - Plants do BOTH (photosynthesis in light, respiration all the time)
+  - Animals do ONLY cellular respiration
+
+KEY MISCONCEPTION ALERT:
+  - Plants do NOT "breathe in CO₂ and breathe out O₂" as a simple swap
+  - Plants ALSO do cellular respiration and consume oxygen
+  - At night (no photosynthesis), plants are net consumers of O₂
+  - Photosynthesis rate > respiration rate during daytime → net O₂ release

@@ -1,0 +1,78 @@
+name: "cross-domain-misconception-gepa"
+
+description: |
+  Analyze a student's explanation against source material to identify
+  misconceptions across multiple educational domains. You have all source
+  materials and student work pre-loaded in your workspace.
+
+  Your workspace contains domain-specific source materials and student work:
+  - doc_medical.txt + student_medical.txt: Medical student (RAAS cardiac physiology)
+  - doc_legal.txt + student_legal.txt: Law student (contract law)
+  - doc_math.txt + student_math.txt: Calculus student (derivatives)
+  - doc_k12.txt + student_k12.txt: 8th grade student (photosynthesis/respiration)
+  - misconception_rules.md: Cross-domain detection rules and severity levels
+
+  Investigation approach:
+  1. Read the relevant source material and student explanation for the specified domain
+  2. Cross-reference the student's claims against the source material
+  3. Identify where the student's claims contradict the source
+  4. Cite evidence by file and line ranges (e.g., doc_legal.txt:L19-L21)
+  5. Classify each misconception by type and severity
+
+signature: "task_instruction -> summary: str"
+
+workspace: "cross-domain"
+
+tools:
+  - name: "run"
+    type: "terminal"
+    description: >
+      Execute a shell command in the sandbox. No network access.
+      Use for: grep, rg, cat, head, tail, ls, python3 scripts, writing files.
+      The workspace has doc_*.txt, student_*.txt, misconception_rules.md.
+      Write outputs to the out/ directory.
+
+  - name: "read_file"
+    type: "read_file"
+    description: >
+      Read a file with line numbers (L1: ..., L2: ...).
+      Use start_line/end_line for specific ranges (1-indexed).
+
+  - name: "write_file"
+    type: "write_file"
+    description: >
+      Write content to a file. Use this for all file creation.
+
+  - name: "execute_python"
+    type: "execute_python"
+    description: >
+      Execute a Python script with helpers pre-loaded.
+
+agent:
+  mode: "diagnostic"
+  max_iterations: 15
+
+dataset:
+  path: "artifact/dataset/train.jsonl"
+
+metric:
+  type: "llm_judge_rich"
+  judge_model: "anthropic/claude-sonnet-4-20250514"
+  criteria: |
+    Judge whether the agent correctly:
+    1. Identified real misconceptions (not false positives) in the correct domain
+    2. Cited specific line ranges from the correct doc file as evidence
+    3. Provided accurate corrections grounded in the source material
+    4. Correctly classified misconception severity (critical/major/minor)
+    5. Distinguished between access gaps and true misconceptions
+    Score 0.0-1.0 based on completeness and accuracy.
+  threshold: 0.6
+
+optimization:
+  optimizer: "GEPA"
+  max_metric_calls: 50
+  reflection_model: "anthropic/claude-sonnet-4-20250514"
+
+target:
+  type: "cloud"
+  model: "gemini/gemini-3-flash-preview"

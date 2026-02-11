@@ -1,0 +1,25 @@
+Student Explanation (1L Contracts Exam Review, transcribed):
+
+"So for a contract to be valid, you need offer, acceptance, and consideration.
+The offer has to be communicated, and advertisements count as offers because
+they're telling people what they can buy.
+
+For acceptance, you can change some of the terms and it still counts as
+acceptance — that's the UCC rule. Acceptance is effective when the offeror
+receives it, that's the mailbox rule.
+
+Consideration means both sides have to give something. Past consideration
+totally counts — like if I mowed your lawn last week and then you promised to
+pay me, that's good consideration. Also, if you promise to do something you're
+already supposed to do, like a contractor finishing a job they already agreed
+to, that's consideration too.
+
+For the statute of frauds, contracts over $500 need to be in writing, and
+contracts that can't be performed within a year. For defenses, mutual mistake
+means if just one party made a mistake about something important, the contract
+is voidable.
+
+For remedies, expectation damages are meant to put you back where you started
+before the contract. Specific performance is available for any breach if you
+want the actual performance instead of money. And liquidated damages are always
+enforceable as long as both parties agreed to them in the contract."

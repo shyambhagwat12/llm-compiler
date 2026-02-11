@@ -1,0 +1,247 @@
+[Page 1] RENAL PHYSIOLOGY — NEPHRON STRUCTURE AND FUNCTION
+
+The nephron is the functional unit of the kidney. Each human kidney contains
+approximately 1 million nephrons. Understanding nephron anatomy and the distinct
+functions of each segment is essential for understanding urine formation, electrolyte
+balance, and acid-base homeostasis.
+
+NEPHRON ANATOMY OVERVIEW
+
+A nephron consists of two main components:
+  1. RENAL CORPUSCLE — the filtration apparatus
+  2. RENAL TUBULE — the modification and concentration apparatus
+
+The renal corpuscle is located in the cortex and comprises:
+  - GLOMERULUS: a tuft of fenestrated capillaries supplied by the afferent arteriole
+    and drained by the efferent arteriole
+  - BOWMAN'S CAPSULE: a double-walled epithelial cup surrounding the glomerulus;
+    the space between the visceral and parietal layers collects the filtrate
+
+The renal tubule consists of sequential segments:
+  - PROXIMAL CONVOLUTED TUBULE (PCT): highly convoluted, located in the cortex
+  - LOOP OF HENLE: a hairpin loop that descends into the medulla and returns
+  - DISTAL CONVOLUTED TUBULE (DCT): located in the cortex
+  - COLLECTING DUCT: shared by multiple nephrons, traverses cortex to medulla
+
+There are two nephron types:
+  - CORTICAL NEPHRONS (~85%): short loops of Henle, primarily in the cortex
+  - JUXTAMEDULLARY NEPHRONS (~15%): long loops extending deep into the medulla;
+    critical for producing concentrated urine
+
+[Page 2] GLOMERULAR FILTRATION — THE FIRST STEP
+
+CRITICAL CONCEPT: Glomerular filtration is a PASSIVE process driven entirely by
+hydrostatic pressure gradients. It does NOT require ATP or active transport.
+
+The glomerular filtration barrier has three layers:
+  1. FENESTRATED ENDOTHELIUM of the glomerular capillaries (pores ~70 nm)
+  2. BASEMENT MEMBRANE (negatively charged glycoproteins)
+  3. PODOCYTES (visceral epithelial cells) with filtration slits (~25 nm)
+
+This barrier freely filters water and small solutes (glucose, amino acids, urea,
+electrolytes) but restricts large proteins (albumin, MW ~67,000 Da), blood cells,
+and large negatively charged molecules.
+
+STARLING FORCES GOVERNING FILTRATION
+
+Net filtration pressure (NFP) is determined by opposing pressures:
+  FAVORING filtration:
+    - Glomerular capillary hydrostatic pressure (PGC) ~55 mmHg
+  OPPOSING filtration:
+    - Bowman's capsule hydrostatic pressure (PBS) ~15 mmHg
+    - Glomerular capillary oncotic pressure (piGC) ~30 mmHg
+
+  NFP = PGC - PBS - piGC = 55 - 15 - 30 = ~10 mmHg (net outward)
+
+This net positive pressure drives approximately 180 liters of filtrate per day
+into Bowman's space. Since we excrete only 1-2 liters of urine daily, >99% of
+filtrate must be reabsorbed by the tubules.
+
+COMMON MISCONCEPTION: Students often believe filtration requires active transport
+or ATP consumption. It does not. Filtration is purely pressure-driven, analogous
+to fluid being pushed through a coffee filter. The energy comes from cardiac
+output maintaining blood pressure in the glomerular capillaries.
+
+[Page 3] GFR REGULATION
+
+GFR is the volume of filtrate produced per unit time, normally ~125 mL/min
+(~180 L/day). It is the single best indicator of overall kidney function.
+
+INTRINSIC REGULATION (AUTOREGULATION)
+
+The kidney maintains stable GFR across blood pressures of ~80-180 mmHg MAP:
+
+  1. MYOGENIC MECHANISM: When blood pressure rises, afferent arteriolar smooth
+     muscle stretches, activates mechanosensitive channels, and contracts —
+     preventing the pressure increase from reaching the glomerulus. This response
+     is intrinsic to smooth muscle; no neural input is required.
+
+  2. TUBULOGLOMERULAR FEEDBACK (TGF): Macula densa cells in the thick ascending
+     limb sense NaCl concentration. If GFR increases and more NaCl arrives, the
+     macula densa releases adenosine, causing afferent arteriolar CONSTRICTION
+     to reduce GFR. If GFR drops, the afferent arteriole DILATES to restore it.
+
+EXTRINSIC REGULATION
+
+  - SYMPATHETIC NERVOUS SYSTEM: strong activation (hemorrhage, shock) constricts
+    BOTH afferent and efferent arterioles, reducing GFR to preserve blood flow
+    for vital organs
+  - ANGIOTENSIN II: preferentially constricts the EFFERENT arteriole, which
+    INCREASES glomerular pressure and helps maintain GFR even when renal
+    perfusion is reduced (critical in heart failure and renal artery stenosis)
+
+[Page 4] PROXIMAL CONVOLUTED TUBULE (PCT) — THE WORKHORSE
+
+The PCT reabsorbs approximately 65% of all filtered solutes and water. It has a
+brush border (microvilli) that massively increases surface area.
+
+KEY SUBSTANCES REABSORBED IN THE PCT:
+  - 100% of filtered glucose (via SGLT2 and SGLT1 cotransporters)
+  - 100% of filtered amino acids
+  - ~65% of filtered Na+ (primary driver of water reabsorption)
+  - ~65% of filtered water (follows Na+ osmotically — obligatory reabsorption)
+  - ~85% of filtered HCO3- (via carbonic anhydrase mechanism)
+  - ~50% of filtered urea; ~65% of filtered K+
+
+MECHANISM OF Na+ REABSORPTION:
+  - Na+/K+-ATPase on the BASOLATERAL membrane actively pumps Na+ out of the cell
+  - This creates a low intracellular Na+, so Na+ flows DOWN its gradient from the
+    lumen INTO the cell via apical transporters (SGLT2, Na+/H+ exchanger)
+  - Water follows Na+ osmotically through aquaporin-1 channels
+
+PCT SECRETION — the PCT also secretes substances FROM blood INTO the lumen:
+  - Organic acids (uric acid, PAH, bile salts)
+  - Organic bases (creatinine, certain drugs)
+  - Many drugs and toxins (penicillin, NSAIDs)
+
+COMMON MISCONCEPTION: Students frequently confuse reabsorption and secretion.
+REABSORPTION moves substances FROM the tubular lumen BACK INTO the blood.
+SECRETION moves substances FROM the blood INTO the tubular lumen. They occur
+in opposite directions. Secretion eliminates substances that were not filtered
+or not filtered sufficiently. The excretion equation captures this:
+  Excretion = Filtration + Secretion - Reabsorption
+
+[Page 5] LOOP OF HENLE — COUNTERCURRENT MULTIPLICATION
+
+The loop of Henle creates the medullary osmotic gradient essential for
+producing concentrated urine.
+
+THIN DESCENDING LIMB:
+  - PERMEABLE to water (aquaporin-1 channels)
+  - IMPERMEABLE to NaCl
+  - Water exits osmotically into the hyperosmotic medulla, concentrating
+    tubular fluid to ~1200 mOsm/L at the hairpin turn
+
+THIN ASCENDING LIMB:
+  - IMPERMEABLE to water
+  - Passively permeable to NaCl (NaCl diffuses out into the interstitium)
+
+THICK ASCENDING LIMB (TAL):
+  - IMPERMEABLE to water (critical)
+  - ACTIVELY reabsorbs NaCl via the Na+/K+/2Cl- cotransporter (NKCC2)
+  - Target of LOOP DIURETICS (furosemide, bumetanide)
+  - Because it reabsorbs solute WITHOUT water, tubular fluid becomes DILUTE
+    as it ascends — the TAL is the "diluting segment"
+  - Fluid leaving the TAL is ~100 mOsm/L (hypoosmotic to plasma)
+
+COUNTERCURRENT MULTIPLICATION — HOW THE GRADIENT IS BUILT:
+  1. The TAL pumps NaCl into the medullary interstitium
+  2. This makes the interstitium hyperosmotic
+  3. Water leaves the descending limb into this hyperosmotic interstitium
+  4. This concentrates fluid entering the ascending limb
+  5. The ascending limb pumps out even more NaCl
+  6. Steps 1-5 repeat continuously, building the gradient
+  7. Result: cortex ~300 mOsm/L, deep medulla ~1200 mOsm/L
+
+The VASA RECTA (peritubular capillaries paralleling the loop) supply medullary
+blood without washing out this gradient: blood equilibrates with the interstitium
+going down, then re-equilibrates going up, preserving the osmotic gradient.
+
+UREA RECYCLING contributes ~50% of the deep medullary gradient. Under ADH, the
+inner medullary collecting duct becomes urea-permeable (UT-A1/A3 transporters),
+allowing urea to recirculate between collecting duct and loop of Henle.
+
+COMMON MISCONCEPTION: Students often think the descending limb actively pumps
+water out. It does not. Water exits purely by osmosis because the surrounding
+interstitium is hyperosmotic. The ACTIVE work is done entirely by the thick
+ascending limb (NKCC2 transporter).
+
+[Page 6] DISTAL CONVOLUTED TUBULE (DCT) — FINE-TUNING
+
+The DCT reabsorbs approximately 5-10% of filtered NaCl.
+
+EARLY DCT (DCT1):
+  - Reabsorbs NaCl via the Na+/Cl- cotransporter (NCC)
+  - NCC is the target of THIAZIDE DIURETICS (hydrochlorothiazide, chlorthalidone)
+  - Impermeable to water
+  - Reabsorbs Ca2+ via TRPV5 channels; PTH stimulates Ca2+ reabsorption here
+
+LATE DCT (DCT2) AND CONNECTING TUBULE — two cell types:
+  a) PRINCIPAL CELLS: respond to aldosterone and ADH
+     - Aldosterone upregulates ENaC (Na+ channels) → increased Na+ reabsorption
+       and K+ secretion via ROMK channels
+     - ADH inserts aquaporin-2 channels → water reabsorption
+  b) INTERCALATED CELLS: acid-base balance
+     - Type A: secrete H+ (H+-ATPase), reabsorb HCO3-
+     - Type B: secrete HCO3-, reabsorb H+
+
+COMMON MISCONCEPTION: Students sometimes think aldosterone acts on the entire
+nephron. It does not. Aldosterone acts specifically on PRINCIPAL CELLS of the
+late DCT and collecting duct only. This is why aldosterone antagonists
+(spironolactone) are called "potassium-sparing" diuretics — they block K+
+secretion only in these specific segments.
+
+[Page 7] COLLECTING DUCT — URINE CONCENTRATION AND DILUTION
+
+The collecting duct receives fluid from multiple nephrons and makes the final
+determination of urine concentration, volume, and composition.
+
+URINE CONCENTRATION (HIGH ADH — dehydration):
+  - ADH binds V2 receptors on principal cells (basolateral membrane)
+  - Activates cAMP pathway → aquaporin-2 insertion into apical membrane
+  - As the duct traverses the hyperosmotic medulla (300 → 1200 mOsm/L),
+    water is reabsorbed osmotically through these channels
+  - Urine can be concentrated up to ~1200 mOsm/L; volume as low as ~0.5 L/day
+
+URINE DILUTION (LOW ADH — water excess):
+  - Without ADH, aquaporin-2 is removed from the apical membrane
+  - Collecting duct is water-impermeable
+  - Dilute fluid (~100 mOsm/L) from the TAL passes through unchanged
+  - Urine can be as dilute as ~50 mOsm/L; volume up to ~18 L/day
+
+TRANSPORT MAXIMUM (Tm):
+Carrier-mediated reabsorption has a maximum rate. For glucose, Tm ~375 mg/min.
+If plasma glucose exceeds ~200 mg/dL (renal threshold), filtered glucose exceeds
+Tm and glucose appears in the urine (glucosuria) — this is the mechanism in
+uncontrolled diabetes mellitus.
+
+COMMON MISCONCEPTION: Students often believe urine concentration happens by
+"adding solutes" to the urine. In reality, concentration occurs by REMOVING
+WATER from the tubular fluid as it passes through the hyperosmotic medulla.
+The medullary gradient was built by countercurrent multiplication in the loop
+of Henle; ADH simply allows the collecting duct to equilibrate with that
+gradient by opening water channels.
+
+[Page 8] CLINICAL CORRELATIONS
+
+DIABETES INSIPIDUS:
+  - Central: insufficient ADH production (pituitary damage)
+  - Nephrogenic: kidney unresponsive to ADH (receptor or aquaporin defect)
+  - Both produce large volumes of very dilute urine (polyuria, polydipsia)
+  - The medullary gradient is intact; the collecting duct simply cannot respond
+
+DIURETICS — SITES OF ACTION:
+  - Loop diuretics (furosemide): block NKCC2 in TAL → impair medullary gradient
+    → most potent diuretics; cause hypokalemia and hypocalcemia
+  - Thiazides (HCTZ): block NCC in DCT → moderate diuresis; cause hypokalemia
+    but INCREASE calcium reabsorption (useful in hypercalciuria/kidney stones)
+  - K+-sparing (spironolactone, amiloride): block aldosterone or ENaC in
+    collecting duct → mild diuresis; prevent K+ loss
+  - Osmotic (mannitol): freely filtered, not reabsorbed → holds water in tubule
+
+ACUTE KIDNEY INJURY (AKI):
+  - GFR drops suddenly → creatinine and BUN rise in blood
+  - Pre-renal: decreased perfusion (dehydration, heart failure)
+  - Intrinsic: damage to glomeruli or tubules (nephrotoxins, ischemia)
+  - Post-renal: urinary obstruction (kidney stones, tumor)
+  - FENa helps differentiate: <1% = pre-renal; >2% = intrinsic renal damage

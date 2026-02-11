@@ -1,0 +1,21 @@
+Student Verbal Explanation (transcribed from recording):
+
+"So the RAAS system... basically what happens is the kidney detects low blood
+pressure and releases renin. Renin converts angiotensinogen from the kidneys
+into angiotensin I. Then ACE, which is in the liver, converts angiotensin I
+into angiotensin II.
+
+Angiotensin II is a really powerful vasoconstrictor. It makes blood vessels
+tighten up, which raises blood pressure. It also triggers aldosterone release
+from the adrenal medulla, and aldosterone makes the kidneys hold onto sodium
+and water in the proximal tubule.
+
+For drugs, ACE inhibitors block the conversion, so you get less angiotensin II.
+The main side effect is hyperkalemia because more potassium is retained. Oh and
+they can cause cough because of increased prostaglandins. ARBs are basically
+the same thing but they block the AT2 receptor instead, so they have fewer
+side effects.
+
+In heart failure, you give ACE inhibitors because they reduce preload. But you
+have to be careful with renal artery stenosis because ACE inhibitors can cause
+the afferent arteriole to dilate too much and drop GFR."

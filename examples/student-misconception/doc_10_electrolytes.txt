@@ -1,0 +1,259 @@
+Electrolyte Balance & Acid-Base Physiology
+
+OVERVIEW
+
+Electrolyte balance and acid-base homeostasis are among the most tightly regulated
+systems in human physiology. Even small deviations in serum electrolyte concentrations
+or blood pH can produce life-threatening cardiac arrhythmias, seizures, or respiratory
+failure. Understanding these systems requires mastery of the hormonal axes that govern
+each electrolyte, the buffer chemistry that stabilizes pH, and the compensatory
+mechanisms the body uses to restore equilibrium when primary disturbances occur.
+
+MAJOR ELECTROLYTES
+
+Sodium (Na+)
+Normal serum range: 135-145 mEq/L. Sodium is the principal extracellular cation and
+the primary determinant of plasma osmolality. Because water follows sodium by osmosis,
+sodium balance is effectively water balance. Hyponatremia (serum Na+ < 135 mEq/L) is
+the most common electrolyte disorder in hospitalized patients and is far more often
+caused by excess water retention than by true sodium depletion. Hypernatremia (serum
+Na+ > 145 mEq/L) almost always reflects free water deficit, not sodium excess.
+
+Potassium (K+)
+Normal serum range: 3.5-5.0 mEq/L. Potassium is the principal intracellular cation,
+with approximately 98% residing inside cells. The steep concentration gradient across
+cell membranes (intracellular ~140 mEq/L vs. extracellular ~4 mEq/L) is essential for
+the resting membrane potential of cardiac myocytes and neurons.
+Hyperkalemia does NOT always indicate excessive potassium intake. Common causes include
+transcellular shifts (acidosis drives potassium out of cells), impaired renal excretion
+(renal failure, aldosterone deficiency), and cellular lysis (rhabdomyolysis, tumor lysis
+syndrome). A patient can be hyperkalemic with depleted total body potassium stores if
+distribution is shifted extracellularly.
+
+Calcium (Ca2+)
+Normal total serum calcium: 8.5-10.5 mg/dL. Approximately 40% is bound to albumin,
+10% complexed with anions, and 50% circulates as ionized (free) calcium, the
+physiologically active form. Always correct for albumin: corrected Ca = measured Ca +
+0.8 x (4.0 - albumin). Hypocalcemia manifests as neuromuscular excitability (Chvostek
+sign, Trousseau sign, tetany, seizures), while hypercalcemia causes neuromuscular
+depression, constipation, polyuria, and shortened QT interval.
+
+Magnesium (Mg2+)
+Normal serum range: 1.7-2.2 mg/dL. Magnesium is a required cofactor for over 300
+enzymatic reactions. Hypomagnesemia frequently coexists with hypokalemia and
+hypocalcemia because magnesium is required for Na+/K+-ATPase function and PTH
+secretion. Refractory hypokalemia or hypocalcemia should always prompt magnesium check.
+
+Chloride (Cl-)
+Normal serum range: 96-106 mEq/L. Chloride is the principal extracellular anion.
+Chloride and bicarbonate have a reciprocal relationship: hyperchloremic metabolic
+acidosis (normal anion gap) occurs when chloride rises to replace lost bicarbonate.
+
+Phosphate (PO4 3-)
+Normal serum range: 2.5-4.5 mg/dL. Phosphate is essential for ATP synthesis, nucleic
+acid structure, bone mineralization, and the phosphate buffer system. Phosphate and
+calcium have an inverse relationship in serum, partly mediated by PTH and vitamin D.
+
+SODIUM AND WATER BALANCE
+
+Osmolality and Tonicity
+Plasma osmolality (normal 275-295 mOsm/kg) is calculated as:
+Plasma osmolality = 2(Na+) + glucose/18 + BUN/2.8
+Tonicity (effective osmolality) excludes freely permeable solutes like urea and
+reflects only solutes that generate osmotic force across cell membranes.
+
+Antidiuretic Hormone (ADH / Vasopressin)
+ADH is synthesized in the hypothalamus and released from the posterior pituitary. Its
+primary stimulus is increased plasma osmolality. ADH acts on V2 receptors in the
+collecting duct, inserting aquaporin-2 channels to increase water reabsorption. ADH is
+also released in response to decreased effective circulating volume, explaining why
+hyponatremia occurs in heart failure and cirrhosis despite low osmolality.
+SIADH produces euvolemic hyponatremia: excess ADH causes water retention, diluting
+sodium. Treatment is water restriction, not sodium administration.
+
+POTASSIUM REGULATION
+
+Renal Excretion
+The kidney handles ~90% of daily potassium excretion, principally through secretion in
+the cortical collecting duct. Aldosterone stimulates ENaC to reabsorb sodium, creating
+an electrochemical gradient that drives potassium secretion through ROMK channels.
+
+Transcellular Shifts
+- Insulin stimulates Na+/K+-ATPase, driving potassium into cells (hence insulin +
+  glucose is used emergently for hyperkalemia).
+- Beta-2 adrenergic stimulation also activates Na+/K+-ATPase (albuterol lowers K+).
+- Mineral acidosis: H+ enters cells in exchange for K+, causing hyperkalemia. Per 0.1
+  unit pH decrease, serum K+ rises ~0.2-0.4 mEq/L. Organic acidoses cause less
+  predictable shifts.
+- Alkalosis promotes potassium entry into cells, producing hypokalemia.
+Clinical implication: serum potassium does not reliably reflect total body potassium.
+A DKA patient may present with normal or high serum K+ despite profound total body
+depletion. When insulin corrects the acidosis, dangerous hypokalemia can result.
+
+CALCIUM HOMEOSTASIS
+
+Parathyroid Hormone (PTH)
+PTH is secreted in response to low ionized calcium. PTH RAISES serum calcium by:
+1. Stimulating osteoclast-mediated bone resorption
+2. Increasing renal calcium reabsorption in the distal convoluted tubule
+3. Stimulating 1-alpha-hydroxylase in the kidney, converting 25-OH vitamin D to active
+   1,25-(OH)2 vitamin D (calcitriol), increasing intestinal calcium absorption
+PTH also promotes renal phosphate excretion (phosphaturic effect).
+Common misconception: students reverse PTH and calcitonin effects. PTH RAISES calcium;
+calcitonin LOWERS calcium. Mnemonic: calcitonin "tones down" calcium.
+
+Calcitonin
+Secreted by thyroid parafollicular C cells in response to high serum calcium. It acts
+to LOWER serum calcium primarily by inhibiting osteoclast activity, reducing bone
+resorption. Its physiological importance in adults is relatively minor compared to PTH;
+thyroidectomized patients on thyroid hormone replacement do not typically develop
+calcium disorders from calcitonin absence alone.
+
+Vitamin D
+Cholecalciferol undergoes 25-hydroxylation in the liver (storage form measured
+clinically) then 1-alpha-hydroxylation in the kidney (active form). Active vitamin D
+increases intestinal absorption of calcium and phosphate, promotes bone mineralization,
+and enhances renal calcium reabsorption. PTH stimulates the renal hydroxylase step.
+
+ACID-BASE FUNDAMENTALS
+
+pH and the Henderson-Hasselbalch Equation
+Normal arterial blood pH: 7.35-7.45. pH = -log[H+].
+Henderson-Hasselbalch: pH = 6.1 + log([HCO3-] / [0.03 x pCO2])
+pH depends on the RATIO of bicarbonate (metabolic component) to dissolved CO2
+(respiratory component), not on the absolute value of either.
+Normal values: pH 7.40, pCO2 40 mmHg, HCO3- 24 mEq/L.
+Critical misconception: acidosis means pH shifted below 7.40, NOT below 7.0. A pH of
+7.35 is still alkaline in absolute chemistry terms but represents acidosis
+physiologically. The reference point is 7.40, not 7.0.
+
+BUFFER SYSTEMS
+
+Bicarbonate Buffer System
+CO2 + H2O <-> H2CO3 <-> H+ + HCO3-
+The most important extracellular buffer because both components are independently
+regulated: CO2 by the lungs and HCO3- by the kidneys. This open system provides
+enormous buffering capacity despite pKa (6.1) being far from physiologic pH.
+
+Phosphate Buffer System
+H2PO4- <-> H+ + HPO4 2-
+More effective per mole at physiologic pH (pKa 6.8) but present in much lower blood
+concentration than bicarbonate. Principal buffer in renal tubular fluid.
+
+Protein Buffer System
+Proteins, including hemoglobin, contain imidazole groups (histidine residues) that can
+accept or donate protons near physiologic pH. Hemoglobin is quantitatively the most
+important intracellular buffer due to its high concentration in red blood cells and its
+role in CO2 transport (the chloride shift / Hamburger phenomenon).
+
+RESPIRATORY VS. METABOLIC ACID-BASE DISORDERS
+
+Respiratory Acidosis
+Primary disturbance: increased pCO2 (hypercapnia) due to hypoventilation.
+Causes: COPD, neuromuscular disease, drug-induced respiratory depression, obesity
+hypoventilation syndrome.
+Compensation: the kidneys retain bicarbonate and excrete hydrogen ions. Renal
+compensation requires 3-5 days to reach maximal effect (hence the distinction between
+acute and chronic respiratory acidosis).
+
+Respiratory Alkalosis
+Primary disturbance: decreased pCO2 (hypocapnia) due to hyperventilation.
+Causes: anxiety, pain, hypoxemia, salicylate toxicity (early), high altitude, pregnancy,
+hepatic encephalopathy.
+Compensation: the kidneys excrete bicarbonate and retain hydrogen ions. Full renal
+compensation takes several days.
+
+Metabolic Acidosis
+Primary: decreased HCO3-. Causes classified by anion gap.
+Compensation: lungs increase ventilation (Kussmaul breathing), lowering pCO2. Rapid
+onset (minutes), maximal by 12-24 hours.
+Winter's formula: expected pCO2 = 1.5(HCO3-) + 8 (+/- 2).
+
+Metabolic Alkalosis
+Primary: increased HCO3-.
+Causes: vomiting (HCl loss), diuretics, volume contraction, hyperaldosteronism.
+Compensation: lungs decrease ventilation, raising pCO2. Limited because hypoventilation
+causes hypoxemia, which eventually stimulates breathing.
+
+COMPENSATION: CRITICAL CONCEPTS
+
+Compensation NEVER fully corrects pH to 7.40. If pH is exactly 7.40 with abnormal pCO2
+and HCO3-, suspect a mixed disorder.
+Key misconception: the direction of compensation. Compensation always moves in the SAME
+direction as the primary change. If HCO3- is low (metabolic acidosis), pCO2 also goes
+low. If pCO2 is high (respiratory acidosis), HCO3- also goes high. Students often
+think compensation should move in the opposite direction. The primary change is
+pathological; the compensatory change is physiological. Both move the same way.
+To distinguish primary from compensatory when both are abnormal, use the pH:
+- pH < 7.40: the acidosis process is primary
+- pH > 7.40: the alkalosis process is primary
+Compensation never overcorrects. If pH crosses 7.40, a mixed disorder is present.
+
+ANION GAP
+
+Anion gap = Na+ - (Cl- + HCO3-)
+Normal: 8-12 mEq/L.
+An elevated anion gap indicates unmeasured acid accumulation. Mnemonic MUDPILES:
+Methanol, Uremia, DKA, Propylene glycol, Isoniazid/Iron, Lactic acidosis, Ethylene
+glycol, Salicylates.
+Normal anion gap (hyperchloremic) acidosis: bicarbonate lost and replaced by chloride.
+Causes: diarrhea, renal tubular acidosis, normal saline overresuscitation.
+Delta-delta ratio: change in AG should roughly equal change in HCO3-. If AG rise
+exceeds HCO3- fall, concurrent metabolic alkalosis. If HCO3- fall exceeds AG rise,
+concurrent non-gap metabolic acidosis.
+
+ABG INTERPRETATION: SYSTEMATIC APPROACH
+
+Step 1: pH. Below 7.35 = acidemia. Above 7.45 = alkalemia.
+Step 2: Identify primary disorder. Acidemic: high pCO2 (respiratory) or low HCO3-
+(metabolic)? Alkalemic: low pCO2 (respiratory) or high HCO3- (metabolic)?
+Step 3: Assess compensation using expected formulas. If over- or under-compensated,
+mixed disorder is present.
+Step 4: Calculate anion gap if metabolic acidosis. If elevated, check delta-delta.
+Step 5: Clinical correlation.
+
+Example: pH 7.28, pCO2 24 mmHg, HCO3- 11 mEq/L, Na+ 140, Cl- 105.
+- Step 1: pH 7.28 = acidemia.
+- Step 2: HCO3- 11 (low) = metabolic acidosis. pCO2 24 (low) = respiratory
+  compensation (not primary respiratory alkalosis, because pH is acidemic).
+- Step 3: Winter's formula: expected pCO2 = 1.5(11) + 8 = 24.5. Actual pCO2 = 24.
+  Compensation is appropriate (simple metabolic acidosis).
+- Step 4: Anion gap = 140 - (105 + 11) = 24 (elevated). Anion gap metabolic acidosis.
+- Step 5: Differential includes DKA, lactic acidosis, toxic ingestion, uremia.
+
+CLINICAL INTEGRATION: COMMON MISCONCEPTION AREAS
+
+1. Hyperkalemia does not always mean the patient consumed too much potassium.
+   Transcellular shifts (acidosis, insulin deficiency, cell lysis) are equally or more
+   common causes than dietary excess.
+
+2. PTH raises calcium; calcitonin lowers calcium. Students frequently reverse these.
+   Remember: the parathyroids sense LOW calcium and respond by raising it.
+
+3. Acidosis means pH is below 7.40, not below 7.0. Blood is never truly "acidic" in
+   the chemistry sense under survivable conditions. The physiologic reference is 7.40.
+
+4. Compensation moves in the SAME direction as the primary disturbance, not the
+   opposite. Both values (pCO2 and HCO3-) move together; the primary moves first
+   and pathologically, the compensatory change follows physiologically.
+
+5. Compensation never overcorrects. If pH has crossed to the other side of 7.40,
+   either the compensation is not the only secondary process (mixed disorder) or
+   the primary disorder was misidentified.
+
+6. Normal anion gap acidosis is not "less serious" than elevated anion gap acidosis.
+   Severe hyperchloremic acidosis from diarrhea or RTA can be life-threatening.
+
+7. Hyponatremia is almost always a problem of water excess, not sodium deficiency.
+   The treatment (water restriction) follows from this understanding.
+
+8. Serum potassium does not equal total body potassium. A DKA patient with K+ of
+   5.5 mEq/L may have a total body deficit of 200-400 mEq and will become dangerously
+   hypokalemic when insulin is administered.
+
+9. Albumin correction for calcium is essential. A patient with low albumin may have
+   a "normal" total calcium but dangerously low ionized calcium, or vice versa.
+
+10. Magnesium must be checked when hypokalemia or hypocalcemia is refractory to
+    replacement. Magnesium is required for proper function of the Na+/K+-ATPase and
+    for normal PTH secretion and action.

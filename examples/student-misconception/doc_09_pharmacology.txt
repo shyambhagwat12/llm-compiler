@@ -1,0 +1,233 @@
+[Page 1] DRUG METABOLISM & PHARMACOKINETICS — OVERVIEW
+
+Pharmacokinetics describes what the body does to a drug, summarized as ADME:
+Absorption, Distribution, Metabolism, and Elimination. These processes govern the
+drug concentration at the site of action over time.
+
+ABSORPTION
+Absorption is the movement of a drug from its administration site into the systemic
+circulation. Key factors:
+  - Route: IV bypasses absorption entirely (drug enters blood directly). Oral,
+    sublingual, transdermal, IM, and SC routes all require an absorption step.
+  - Physicochemical properties: Lipophilicity, molecular size, ionization state
+    (governed by pKa and local pH), and solubility determine membrane crossing.
+  - GI factors (oral drugs): Gastric emptying, motility, blood flow, food, and
+    co-administered drugs all modify absorption.
+Most oral drugs are absorbed in the small intestine due to its enormous surface area.
+
+BIOAVAILABILITY (F)
+Bioavailability is the fraction of an administered dose reaching the systemic
+circulation in active form. IV administration has F = 1.0 by definition. Oral
+bioavailability is reduced by incomplete absorption and first-pass metabolism.
+
+FIRST-PASS METABOLISM
+After oral absorption, drug enters the portal vein and passes through the liver
+BEFORE reaching the systemic circulation. The liver can metabolize a large fraction
+during this first pass, drastically reducing bioavailability.
+  - Nitroglycerin: oral F < 1% (given sublingually to bypass first-pass)
+  - Morphine: oral F ~25%
+  - Propranolol: oral F ~25%
+Important: The gut wall also contributes — enterocytes express CYP3A4, so some drug
+is metabolized before even reaching the portal vein. First-pass effect = gut wall
+metabolism + hepatic metabolism combined.
+Routes bypassing first-pass: sublingual, transdermal, inhalational, IV, IM, SC, and
+partially rectal (lower rectum drains via inferior rectal vein, bypassing the portal system).
+
+[Page 2] DISTRIBUTION AND VOLUME OF DISTRIBUTION
+
+Once in the systemic circulation, drug distributes throughout the body based on:
+  - Blood flow: Highly perfused organs (brain, heart, liver, kidneys) receive drug
+    first; poorly perfused tissues (fat, bone) receive drug slowly.
+  - Capillary permeability: The blood-brain barrier restricts entry to lipophilic,
+    small, uncharged molecules.
+  - Tissue binding: Some drugs accumulate in specific tissues (tetracyclines in bone,
+    amiodarone in fat).
+
+VOLUME OF DISTRIBUTION (Vd)
+Vd is a theoretical proportionality constant — NOT a real anatomical space:
+    Vd = Total drug in body / Plasma concentration
+  - Low Vd (~3-8 L): Drug stays in plasma. Examples: warfarin, heparin.
+  - Moderate Vd (~15-40 L): Drug distributes into extracellular fluid.
+  - High Vd (hundreds to thousands of L): Drug is sequestered in tissues.
+    Examples: chloroquine (~13,000 L), digoxin (~500 L).
+A Vd of 500 L does not mean the drug occupies 500 liters of fluid — it means the
+drug is extensively tissue-bound with low plasma concentrations. High-Vd drugs are
+NOT easily removed by hemodialysis.
+
+PROTEIN BINDING
+Many drugs bind reversibly to plasma proteins (albumin for acidic drugs, alpha-1-acid
+glycoprotein for basic drugs). Only FREE (unbound) drug is pharmacologically active:
+  - Bound drug cannot cross membranes, bind receptors, be filtered, or be metabolized
+  - Bound drug serves as a reservoir releasing free drug as it is cleared
+For highly bound drugs (warfarin ~99% bound), a shift from 99% to 98% bound doubles
+the free fraction (1% to 2%), potentially causing toxicity.
+Clinical: Hypoalbuminemia (liver disease, nephrotic syndrome) increases the free
+fraction of albumin-bound drugs. Drug displacement interactions are usually
+clinically insignificant because increased free drug is also cleared faster.
+
+[Page 3] HALF-LIFE, STEADY STATE, AND DOSING
+
+HALF-LIFE (t1/2)
+The time for plasma concentration to decrease by 50%:
+    t1/2 = (0.693 x Vd) / CL
+Half-life depends on BOTH Vd and clearance. A long half-life can result from large
+Vd, low clearance, or both.
+Critical distinction: Half-life is NOT duration of action. Duration depends on the
+minimum effective concentration relative to peak level and on receptor binding
+kinetics. A drug with a 4-hour half-life may have 24-hour effects if it binds
+irreversibly to its target (e.g., aspirin on platelets).
+
+STEADY STATE
+With repeated dosing, plasma levels accumulate until input rate = elimination rate.
+  - Reached in ~4-5 half-lives regardless of dose or route
+  - Doubling the dose doubles the steady-state level but does NOT change the time
+    to reach steady state
+  - Only a loading dose achieves target levels faster
+
+LOADING DOSE vs MAINTENANCE DOSE
+  - Loading dose = (Vd x Target concentration) / F — achieves therapeutic levels
+    rapidly without waiting 4-5 half-lives.
+  - Maintenance dose = (CL x Target concentration x Dosing interval) / F — sustains
+    steady-state concentration.
+Example: Digoxin (t1/2 ~40 h) would take ~8 days to reach steady state without a
+loading dose.
+
+[Page 4] HEPATIC METABOLISM — PHASE I AND PHASE II
+
+Drug metabolism primarily occurs in the liver, converting lipophilic drugs to
+hydrophilic metabolites for excretion. However, NOT all drugs require hepatic
+metabolism — some are eliminated unchanged by the kidneys (lithium, aminoglycosides,
+gabapentin, metformin) or by plasma esterases (succinylcholine, remifentanil).
+
+PHASE I REACTIONS (Functionalization)
+Introduce or expose a functional group (-OH, -NH2, -SH) via oxidation, reduction,
+or hydrolysis. Most Phase I oxidation is catalyzed by the CYP450 enzyme system in
+hepatocyte smooth endoplasmic reticulum.
+Key CYP450 isoforms:
+  - CYP3A4: ~50% of drugs. Substrates: statins, cyclosporine, midazolam, nifedipine.
+  - CYP2D6: ~25% of drugs; highly polymorphic. Substrates: codeine → morphine
+    (prodrug), tamoxifen, metoprolol, fluoxetine.
+  - CYP2C9: Warfarin (S-enantiomer), NSAIDs, phenytoin.
+  - CYP2C19: Clopidogrel (prodrug), omeprazole, diazepam.
+  - CYP1A2: Theophylline, caffeine, clozapine.
+  - CYP2E1: Acetaminophen → NAPQI (hepatotoxic metabolite detoxified by glutathione).
+Phase I can produce active, inactive, or toxic metabolites.
+
+PHASE II REACTIONS (Conjugation)
+Attach a polar group to increase water solubility:
+  - Glucuronidation (most common): morphine → morphine-6-glucuronide (active).
+  - Sulfation: Limited capacity, saturates at high concentrations.
+  - Acetylation: NAT2 polymorphism — slow acetylators get more toxicity with
+    isoniazid, hydralazine, procainamide.
+  - Glutathione conjugation: Detoxifies NAPQI from acetaminophen.
+  - Methylation: COMT for catecholamines, TPMT for thiopurines (6-MP, azathioprine).
+Phase II does NOT always require prior Phase I. Lorazepam and oxazepam undergo direct
+glucuronidation — making them safer in severe liver disease where Phase I (CYP450) is
+impaired earlier and more severely than Phase II conjugation.
+
+[Page 5] RENAL ELIMINATION
+
+Three renal processes govern drug excretion:
+
+1. GLOMERULAR FILTRATION
+   Only free (unbound) drug is filtered. GFR ~125 mL/min in healthy adults.
+
+2. TUBULAR SECRETION (proximal convoluted tubule)
+   Active transport via OAT (organic anion transporters, acidic drugs) and OCT
+   (organic cation transporters, basic drugs). Can clear protein-bound drug because
+   drug dissociates from protein in peritubular capillaries.
+   Example: Probenecid blocks OAT secretion of penicillin → higher penicillin levels.
+
+3. TUBULAR REABSORPTION
+   Passive reabsorption of lipophilic, un-ionized drug from the tubular lumen.
+   Depends on urine pH and drug pKa (Henderson-Hasselbalch):
+     - Weak acids (aspirin): Alkaline urine → ionized → trapped → excreted
+     - Weak bases (amphetamines): Acidic urine → ionized → trapped → excreted
+   Ion trapping is used clinically in overdose management.
+
+CLEARANCE
+Total clearance: CL_total = CL_hepatic + CL_renal + CL_other
+Comparing renal clearance to GFR reveals net secretion vs reabsorption:
+  - CL_renal > GFR → net secretion
+  - CL_renal < GFR → net reabsorption
+  - CL_renal = GFR → filtration alone
+
+[Page 6] DRUG INTERACTIONS — ENZYME INDUCERS vs INHIBITORS
+
+CYP450 ENZYME INDUCERS
+Increase CYP450 synthesis over days to weeks → increased substrate metabolism →
+decreased plasma levels → potential therapeutic failure.
+Major inducers:
+  - Rifampin: Most potent; induces CYP3A4, 2C9, 2C19, 1A2
+  - Carbamazepine: CYP3A4 (also auto-induces its own metabolism)
+  - Phenytoin, Phenobarbital: Broad induction
+  - St. John's Wort: CYP3A4 and P-glycoprotein
+  - Chronic alcohol: CYP2E1 (increases acetaminophen toxicity risk)
+Clinical: Patient on warfarin starts rifampin → warfarin metabolized faster →
+decreased INR → thrombosis risk. Must increase warfarin dose during rifampin.
+
+CYP450 ENZYME INHIBITORS
+Directly block CYP450 activity → decreased substrate metabolism → increased plasma
+levels → potential toxicity. Onset is rapid (can occur with first dose).
+Major inhibitors:
+  - Ketoconazole, itraconazole: Potent CYP3A4 inhibitors
+  - Erythromycin, clarithromycin: CYP3A4 (azithromycin is NOT a significant inhibitor)
+  - Grapefruit juice: Inhibits intestinal CYP3A4 only (not hepatic)
+  - Fluoxetine, paroxetine: Potent CYP2D6 inhibitors
+  - Ritonavir: CYP3A4 (used as pharmacokinetic booster in HIV regimens)
+  - Cimetidine: Broad CYP inhibition
+Key asymmetry: Induction takes days-weeks; inhibition is immediate.
+
+THERAPEUTIC INDEX (TI)
+TI = TD50 / ED50. Higher TI = wider safety margin.
+  - Narrow TI drugs require monitoring: warfarin, lithium, digoxin, phenytoin,
+    aminoglycosides, vancomycin, theophylline, cyclosporine.
+  - Wide TI drugs: most penicillins, benzodiazepines (in isolation).
+
+ZERO-ORDER vs FIRST-ORDER KINETICS
+Most drugs: first-order (constant fraction eliminated per unit time).
+Phenytoin: zero-order at therapeutic doses (CYP2C9/2C19 saturated). Small dose
+increases cause disproportionately large plasma level increases → toxicity risk.
+Ethanol also follows zero-order kinetics at typical consumption levels.
+
+[Page 7] PHARMACOGENOMICS AND SPECIAL POPULATIONS
+
+CYP2D6 polymorphism: Poor metabolizers accumulate active drug (toxicity); ultrarapid
+metabolizers clear it too fast (therapeutic failure). For codeine (prodrug), PMs get
+no analgesic effect while UMs may get fatal opioid toxicity.
+CYP2C19: Affects clopidogrel activation (PMs have reduced antiplatelet effect).
+NAT2: Slow acetylators → isoniazid-induced neuropathy, drug-induced lupus.
+TPMT deficiency: Severe myelosuppression with azathioprine/6-MP.
+
+Renal impairment: Renally-cleared drugs require dose adjustment guided by eGFR.
+Hepatic impairment: No single lab marker like GFR. Phase I impaired before Phase II.
+High hepatic extraction ratio drugs (lidocaine, morphine) are sensitive to changes
+in hepatic blood flow (reduced in cirrhosis).
+
+[Page 8] COMMON MISCONCEPTIONS
+
+1. "All drugs are metabolized by the liver." FALSE. Lithium, aminoglycosides,
+   metformin, and gabapentin are excreted unchanged by the kidneys. Succinylcholine
+   is hydrolyzed by plasma cholinesterases.
+
+2. "Half-life equals duration of action." FALSE. Duration depends on the minimum
+   effective concentration and receptor kinetics, not the elimination rate constant.
+
+3. "Protein-bound drug is active." FALSE. Only free drug crosses membranes, binds
+   receptors, and exerts effects. Bound drug is pharmacologically inert.
+
+4. "CYP3A4 is the only CYP enzyme that matters." FALSE. CYP2D6, CYP2C9, CYP2C19,
+   CYP1A2, and CYP2E1 each metabolize critical drugs with important interactions.
+
+5. "Induction and inhibition have the same onset." FALSE. Inhibition is immediate;
+   induction takes days to weeks (requires new protein synthesis).
+
+6. "Doubling the dose reaches steady state faster." FALSE. Time to steady state
+   depends only on half-life (~4-5 half-lives). Dose determines the level, not the
+   time to reach it.
+
+7. "First-pass metabolism is only hepatic." FALSE. Gut wall CYP3A4 in enterocytes
+   contributes substantially to presystemic metabolism.
+
+8. "Vd represents a real body compartment." FALSE. Vd is a mathematical constant.
+   A Vd of 500 L means extensive tissue sequestration, not 500 liters of fluid.

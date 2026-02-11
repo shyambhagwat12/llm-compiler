@@ -1,0 +1,45 @@
+name: "math-solver"
+
+description: |
+  Solve arithmetic and algebra word problems step by step.
+  Show your work clearly. Use code execution to verify answers.
+  Handle problems involving addition, subtraction, multiplication,
+  division, percentages, and basic algebra.
+
+signature: "problem -> solution: str, answer: str"
+
+tools:
+  - name: code_executor
+    type: sandbox
+    description: "Execute Python code to compute and verify mathematical answers. Use for arithmetic, algebra, and verification."
+
+agent:
+  max_iterations: 3
+
+dataset:
+  synthesis:
+    count: 20
+    diversity:
+      dimensions:
+        - "operation: addition, subtraction, multiplication, division, percentage, algebra"
+        - "difficulty: easy, medium, hard"
+    edge_cases:
+      - "division by zero scenarios"
+      - "very large numbers"
+      - "negative numbers"
+      - "decimal precision"
+
+metric:
+  type: "llm_judge"
+  judge_model: "anthropic/claude-sonnet-4-20250514"
+  criteria: "mathematical correctness of the final answer, clarity of step-by-step solution"
+  threshold: 0.7
+
+optimization:
+  optimizer: "BootstrapFewShot"
+  rounds: 5
+  population_size: 3
+
+target:
+  type: "cloud"
+  model: "gemini/gemini-2.5-flash-lite"

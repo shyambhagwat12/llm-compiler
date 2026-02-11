@@ -1,0 +1,88 @@
+[Page 1] CARDIAC PHYSIOLOGY — RENIN-ANGIOTENSIN-ALDOSTERONE SYSTEM (RAAS)
+
+The renin-angiotensin-aldosterone system (RAAS) is a critical hormonal cascade that
+regulates blood pressure, fluid balance, and electrolyte homeostasis.
+
+STEP 1: RENIN RELEASE
+Juxtaglomerular (JG) cells in the afferent arteriole of the kidney detect:
+  - Decreased renal perfusion pressure
+  - Decreased NaCl delivery to the macula densa
+  - Increased sympathetic nervous system activity (β1 receptors)
+In response, JG cells secrete RENIN into the bloodstream.
+
+STEP 2: ANGIOTENSINOGEN → ANGIOTENSIN I
+Renin is a protease that cleaves ANGIOTENSINOGEN (produced by the liver) into
+ANGIOTENSIN I (Ang I). Angiotensin I is a 10-amino-acid peptide with minimal
+biological activity.
+
+STEP 3: ANGIOTENSIN I → ANGIOTENSIN II
+Angiotensin-converting enzyme (ACE), located primarily on the endothelium of
+pulmonary capillaries, cleaves Ang I into ANGIOTENSIN II (Ang II), an 8-amino-acid
+peptide. This is the primary active hormone of the RAAS.
+
+[Page 2] ACTIONS OF ANGIOTENSIN II
+
+Angiotensin II acts through AT1 receptors (primarily) and AT2 receptors:
+
+AT1 receptor effects:
+  1. VASOCONSTRICTION — direct arteriolar constriction → increases systemic
+     vascular resistance (SVR) and blood pressure
+  2. ALDOSTERONE SECRETION — stimulates the zona glomerulosa of the adrenal
+     cortex to release aldosterone
+  3. ADH (VASOPRESSIN) RELEASE — stimulates posterior pituitary
+  4. PROXIMAL TUBULE Na+ REABSORPTION — direct effect on Na+/H+ exchanger
+  5. THIRST STIMULATION — acts on hypothalamic centers
+  6. SYMPATHETIC POTENTIATION — enhances norepinephrine release
+
+AT2 receptor effects (generally opposing AT1):
+  - Vasodilation
+  - Anti-proliferative effects
+  - Nitric oxide release
+
+ALDOSTERONE ACTIONS
+Aldosterone binds to mineralocorticoid receptors in the DISTAL CONVOLUTED TUBULE
+and COLLECTING DUCT. It increases:
+  - Na+ reabsorption (via ENaC channels)
+  - K+ secretion
+  - H+ secretion
+Net effect: increased blood volume → increased blood pressure
+
+[Page 3] PHARMACOLOGY — ACE INHIBITORS AND ARBs
+
+ACE INHIBITORS (e.g., lisinopril, enalapril, ramipril)
+Mechanism: Block ACE → prevent Ang I → Ang II conversion
+Effects:
+  - Decreased Ang II → decreased vasoconstriction, decreased aldosterone
+  - Increased bradykinin (ACE also degrades bradykinin) → vasodilation
+  - Net: decreased blood pressure, decreased afterload
+Side effects:
+  - Dry cough (due to increased bradykinin)
+  - Angioedema (rare but serious, also bradykinin-related)
+  - Hyperkalemia (decreased aldosterone → decreased K+ secretion)
+  - Contraindicated in pregnancy (teratogenic)
+  - Contraindicated in bilateral renal artery stenosis
+
+ARBs — ANGIOTENSIN II RECEPTOR BLOCKERS (e.g., losartan, valsartan)
+Mechanism: Block AT1 receptors → prevent Ang II action
+Effects: Similar to ACE inhibitors BUT:
+  - No bradykinin accumulation → no cough
+  - Lower angioedema risk
+  - Still cause hyperkalemia
+  - Still contraindicated in pregnancy
+
+[Page 4] CLINICAL CORRELATIONS
+
+HEART FAILURE:
+RAAS is chronically activated in heart failure. While initially compensatory
+(maintains perfusion), chronic activation leads to:
+  - Volume overload (Na+ and water retention)
+  - Cardiac remodeling (fibrosis, hypertrophy)
+  - Increased afterload
+Treatment: ACE inhibitors/ARBs + aldosterone antagonists (spironolactone) are
+cornerstone therapies. They reduce mortality.
+
+RENAL ARTERY STENOSIS:
+In bilateral renal artery stenosis (or stenosis of a solitary kidney), the
+kidney depends on Ang II-mediated efferent arteriolar constriction to maintain
+GFR. ACE inhibitors/ARBs remove this compensatory mechanism → acute renal
+failure. This is why they are contraindicated.

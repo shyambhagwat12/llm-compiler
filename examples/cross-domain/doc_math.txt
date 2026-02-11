@@ -1,0 +1,79 @@
+[Section 1] DIFFERENTIAL CALCULUS — DERIVATIVES AND RULES
+
+DEFINITION OF THE DERIVATIVE
+The derivative of f(x) at a point x=a is:
+  f'(a) = lim(h→0) [f(a+h) - f(a)] / h
+
+This represents the instantaneous rate of change of f at x=a, geometrically
+the slope of the tangent line to f(x) at x=a.
+
+BASIC DIFFERENTIATION RULES
+
+Power Rule: d/dx[x^n] = n·x^(n-1), valid for all real n
+Constant Multiple: d/dx[c·f(x)] = c·f'(x)
+Sum/Difference: d/dx[f(x) ± g(x)] = f'(x) ± g'(x)
+Product Rule: d/dx[f(x)·g(x)] = f'(x)·g(x) + f(x)·g'(x)
+Quotient Rule: d/dx[f(x)/g(x)] = [f'(x)·g(x) - f(x)·g'(x)] / [g(x)]²
+
+CHAIN RULE
+If y = f(g(x)), then dy/dx = f'(g(x)) · g'(x)
+Equivalently: if y = f(u) and u = g(x), then dy/dx = (dy/du)(du/dx)
+
+Example: d/dx[sin(x²)] = cos(x²) · 2x
+
+[Section 2] COMMON DERIVATIVES
+
+Trigonometric:
+  d/dx[sin(x)] = cos(x)
+  d/dx[cos(x)] = -sin(x)
+  d/dx[tan(x)] = sec²(x)
+
+Exponential and Logarithmic:
+  d/dx[e^x] = e^x
+  d/dx[a^x] = a^x · ln(a)
+  d/dx[ln(x)] = 1/x
+  d/dx[log_a(x)] = 1/(x·ln(a))
+
+Inverse Trigonometric:
+  d/dx[arcsin(x)] = 1/√(1-x²)
+  d/dx[arctan(x)] = 1/(1+x²)
+
+[Section 3] APPLICATIONS OF DERIVATIVES
+
+RELATED RATES
+When two or more quantities change with respect to time, use implicit
+differentiation with respect to t. Steps:
+  1. Draw a diagram, identify variables
+  2. Write an equation relating the variables
+  3. Differentiate BOTH sides with respect to t
+  4. Substitute known values and solve
+
+OPTIMIZATION
+To find absolute extrema of f(x) on [a,b]:
+  1. Find critical points: f'(x) = 0 or f'(x) undefined
+  2. Evaluate f at critical points AND endpoints
+  3. Compare values — largest is absolute max, smallest is absolute min
+
+SECOND DERIVATIVE TEST
+If f'(c) = 0 and f''(c) > 0 → local minimum at c
+If f'(c) = 0 and f''(c) < 0 → local maximum at c
+If f'(c) = 0 and f''(c) = 0 → test is inconclusive
+
+[Section 4] L'HÔPITAL'S RULE AND LIMITS
+
+L'HÔPITAL'S RULE
+If lim(x→a) f(x)/g(x) gives 0/0 or ∞/∞, then:
+  lim(x→a) f(x)/g(x) = lim(x→a) f'(x)/g'(x)
+provided the latter limit exists.
+
+IMPORTANT: L'Hôpital's rule applies ONLY to indeterminate forms 0/0 or ∞/∞.
+It does NOT apply to forms like 0·∞, ∞-∞, 1^∞ directly — these must be
+rewritten first.
+
+MEAN VALUE THEOREM
+If f is continuous on [a,b] and differentiable on (a,b), then there exists
+c in (a,b) such that:
+  f'(c) = [f(b) - f(a)] / (b - a)
+
+Geometric meaning: there is at least one point where the tangent line is
+parallel to the secant line connecting (a, f(a)) and (b, f(b)).

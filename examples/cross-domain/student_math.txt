@@ -1,0 +1,29 @@
+Student Written Work (Calculus I Exam, transcribed):
+
+Problem 1: Find d/dx[x³ · sin(x)]
+"Using the chain rule: d/dx[x³ · sin(x)] = 3x² · cos(x)"
+
+Problem 2: Find d/dx[sin(x²)]
+"d/dx[sin(x²)] = cos(x²) — you just take the derivative of the outside."
+
+Problem 3: Find d/dx[ln(3x)]
+"d/dx[ln(3x)] = 1/(3x) · 3 = 1/x. But actually I think it's 3/x
+because you multiply by the derivative of the inside which is 3."
+
+Problem 4: Evaluate lim(x→2) (x²-4)/(x-2)
+"This is 0/0 so I use L'Hôpital's rule: lim = 2x/1 = 2(2)/1 = 4.
+You can always use L'Hôpital's when you get 0/0."
+
+Problem 5: Find the absolute maximum of f(x) = x³ - 3x on [-2, 3]
+"f'(x) = 3x² - 3 = 0, so x = 1 is a critical point.
+f''(1) = 6(1) = 6 > 0 so x = 1 is the absolute maximum.
+f(1) = 1 - 3 = -2, so the absolute maximum is -2."
+
+Problem 6: d/dx[e^(2x)]
+"d/dx[e^(2x)] = e^(2x) because the derivative of e to anything is just
+e to that thing."
+
+Problem 7: Explain the Mean Value Theorem
+"If a function is continuous on [a,b] then there's a point c where
+f(c) = [f(b) - f(a)]/(b-a). This means the function value equals the
+average rate of change."

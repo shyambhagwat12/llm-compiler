@@ -1,0 +1,248 @@
+[Page 1] NEUROTRANSMISSION & SYNAPTIC SIGNALING — FUNDAMENTALS
+
+NEURON ANATOMY
+
+The neuron is the fundamental signaling unit of the nervous system. Each neuron
+consists of three principal regions:
+
+1. CELL BODY (SOMA)
+   - Contains the nucleus, rough ER (Nissl bodies), Golgi apparatus, mitochondria
+   - Site of most protein synthesis, including neurotransmitter-synthesizing enzymes
+   - Integrates incoming signals; if net excitation exceeds threshold, an action
+     potential is initiated at the axon hillock
+
+2. DENDRITES
+   - Branching extensions that receive signals from other neurons
+   - Contain receptors (ionotropic and metabotropic) on their postsynaptic membrane
+   - Signals in dendrites are GRADED POTENTIALS (not action potentials) — they
+     decay with distance and summate at the axon hillock
+
+3. AXON
+   - Single long projection that conducts action potentials away from the soma
+   - Begins at the AXON HILLOCK (highest density of voltage-gated Na+ channels,
+     lowest threshold for AP initiation)
+   - Terminates at AXON TERMINALS (synaptic boutons) containing synaptic vesicles
+
+MYELIN SHEATH
+  - Lipid-rich insulating layer formed by OLIGODENDROCYTES (CNS, one cell
+    myelinates multiple axons) or SCHWANN CELLS (PNS, one cell per segment)
+  - Gaps between myelin segments are NODES OF RANVIER, enriched in voltage-gated
+    Na+ channels
+  - Myelin enables SALTATORY CONDUCTION: the action potential "jumps" node to
+    node, increasing velocity up to 120 m/s (vs. ~1 m/s unmyelinated)
+  - Demyelinating diseases (multiple sclerosis, Guillain-Barre) slow or block
+    conduction by exposing membrane lacking sufficient Na+ channels
+
+[Page 2] ACTION POTENTIAL GENERATION
+
+An action potential is an all-or-none electrical signal that propagates along
+the axon without decrement.
+
+RESTING MEMBRANE POTENTIAL
+  - Approximately -70 mV (inside negative), maintained by K+ leak channels and
+    the Na+/K+ ATPase (3 Na+ out, 2 K+ in per cycle)
+  - At rest, membrane is most permeable to K+; resting potential is closer to
+    E_K (-90 mV) than to E_Na (+60 mV)
+
+THRESHOLD AND INITIATION
+  - THRESHOLD (~-55 mV): the potential at which enough voltage-gated Na+ channels
+    open to create a self-sustaining positive feedback loop
+  - Subthreshold stimuli produce graded potentials that decay; they do NOT
+    produce action potentials
+  - ALL-OR-NONE: once threshold is reached, the AP fires fully
+
+PHASES OF THE ACTION POTENTIAL
+
+1. DEPOLARIZATION — voltage-gated Na+ channels open rapidly; Na+ influx drives
+   membrane potential toward E_Na, overshooting to ~+30 to +40 mV
+
+2. REPOLARIZATION — Na+ channels INACTIVATE (inactivation gate blocks pore,
+   distinct from closing); voltage-gated K+ channels open (delayed rectifiers);
+   K+ efflux drives potential back toward E_K
+
+3. HYPERPOLARIZATION (undershoot) — K+ channels remain open briefly past resting
+   level; potential dips to ~-80 mV; resolved as K+ channels close
+
+REFRACTORY PERIODS
+
+ABSOLUTE REFRACTORY PERIOD: during depolarization and most of repolarization;
+Na+ channels are open or INACTIVATED; no stimulus of any strength can trigger
+another AP. Ensures unidirectional propagation.
+
+RELATIVE REFRACTORY PERIOD: during late repolarization/hyperpolarization; some
+Na+ channels have returned to closed (resting) state; a STRONGER-than-normal
+stimulus can trigger an AP because the membrane is hyperpolarized.
+
+Key: inactivated channels CANNOT be opened by depolarization. They must first
+return to the closed (resting) state. This is why the absolute refractory
+period exists.
+
+PROPAGATION: In unmyelinated axons, continuous conduction. In myelinated axons,
+saltatory conduction at nodes of Ranvier. The AP is regenerated at full
+amplitude at each point — it does NOT diminish as it travels.
+
+[Page 3] SYNAPTIC TRANSMISSION
+
+STRUCTURE OF THE CHEMICAL SYNAPSE
+  - PRESYNAPTIC TERMINAL: contains synaptic vesicles filled with neurotransmitter
+  - SYNAPTIC CLEFT: ~20 nm gap between pre- and postsynaptic membranes
+  - POSTSYNAPTIC MEMBRANE: contains ionotropic or metabotropic receptors
+
+STEPS OF CHEMICAL SYNAPTIC TRANSMISSION
+
+1. Action potential arrives at the presynaptic terminal
+2. Depolarization opens VOLTAGE-GATED Ca2+ CHANNELS; Ca2+ enters
+3. Ca2+ triggers VESICLE FUSION via SNARE proteins (synaptobrevin, syntaxin,
+   SNAP-25) and the Ca2+ sensor synaptotagmin
+4. Neurotransmitter is released into the cleft by exocytosis (QUANTAL RELEASE)
+5. Neurotransmitter diffuses across the cleft and binds postsynaptic receptors
+6. Receptor activation produces a POSTSYNAPTIC POTENTIAL
+7. Signal termination by:
+   a. REUPTAKE — transporter proteins recapture neurotransmitter (e.g., SERT
+      for serotonin, DAT for dopamine, NET for norepinephrine)
+   b. ENZYMATIC DEGRADATION — e.g., acetylcholinesterase degrades ACh
+   c. DIFFUSION — neurotransmitter drifts away from the synapse
+
+Critical concept: The action potential does NOT travel across the synapse.
+The electrical signal stops at the presynaptic terminal. Chemical neurotransmitter
+carries the signal across the cleft. A NEW electrical event is generated in the
+postsynaptic cell. Signal conversion: electrical -> chemical -> electrical.
+
+[Page 4] POSTSYNAPTIC POTENTIALS
+
+EXCITATORY POSTSYNAPTIC POTENTIAL (EPSP)
+  - Small depolarization of the postsynaptic membrane (toward threshold)
+  - Caused by channels permeable to Na+ (and sometimes Ca2+)
+  - Examples: glutamate on AMPA receptors, ACh on nicotinic receptors
+  - A single EPSP is typically too small to reach threshold alone
+
+INHIBITORY POSTSYNAPTIC POTENTIAL (IPSP)
+  - Small hyperpolarization (away from threshold)
+  - Caused by channels permeable to Cl- (influx) or K+ (efflux)
+  - Examples: GABA on GABA-A receptors, glycine on glycine receptors
+  - Makes the postsynaptic neuron LESS likely to fire
+
+SUMMATION
+  - TEMPORAL: multiple signals from the SAME neuron in rapid succession
+  - SPATIAL: simultaneous signals from DIFFERENT neurons converging
+  - If summed EPSPs and IPSPs at the axon hillock reach threshold, an AP fires
+
+Important: EPSPs and IPSPs are GRADED potentials — they vary in amplitude, decay
+with distance, and summate. Action potentials are ALL-OR-NONE. A postsynaptic
+potential is NOT an action potential; it is a local change that may or may not
+trigger one.
+
+[Page 5] MAJOR NEUROTRANSMITTERS
+
+ACETYLCHOLINE (ACh)
+  - Synthesized from choline + acetyl-CoA by choline acetyltransferase (ChAT)
+  - Degraded by ACETYLCHOLINESTERASE (AChE) in the cleft — NOT by reuptake
+  - Nicotinic receptors (ionotropic): ligand-gated Na+/K+ channels, always
+    EXCITATORY; found at NMJ, autonomic ganglia, CNS
+  - Muscarinic receptors (metabotropic): G protein-coupled; excitatory (M1, M3,
+    M5) or inhibitory (M2, M4); found in heart, smooth muscle, glands, CNS
+  - Key locations: NMJ, parasympathetic postganglionic fibers, all autonomic ganglia
+
+NOREPINEPHRINE (NE)
+  - Catecholamine pathway: Tyrosine -> DOPA -> Dopamine -> NE
+    (rate-limiting: tyrosine hydroxylase)
+  - Removed by REUPTAKE (NET); also degraded by MAO and COMT
+  - Adrenergic receptors (all metabotropic): Alpha-1 (Gq, vasoconstriction),
+    Alpha-2 (Gi, autoinhibition), Beta-1 (Gs, increased HR/contractility),
+    Beta-2 (Gs, bronchodilation)
+  - Key locations: sympathetic postganglionic fibers, locus coeruleus (CNS)
+
+DOPAMINE (DA)
+  - Catecholamine: Tyrosine -> DOPA -> Dopamine
+  - Removed by REUPTAKE (DAT); degraded by MAO and COMT
+  - D1-like (Gs, excitatory), D2-like (Gi, inhibitory)
+  - Pathways: mesolimbic (reward), mesocortical (executive function),
+    nigrostriatal (motor — loss causes Parkinson disease),
+    tuberoinfundibular (inhibits prolactin)
+
+SEROTONIN (5-HT)
+  - Synthesized from TRYPTOPHAN (not tyrosine) via tryptophan hydroxylase
+  - Removed by REUPTAKE (SERT) — target of SSRIs
+  - 14+ receptor subtypes; 5-HT3 is the only ionotropic serotonin receptor
+  - Functions: mood, sleep-wake, appetite, pain, GI motility
+  - ~90-95% of body serotonin is in GI enterochromaffin cells, NOT the brain
+
+GABA (gamma-aminobutyric acid)
+  - PRIMARY INHIBITORY neurotransmitter of the CNS
+  - Synthesized from glutamate by glutamic acid decarboxylase (GAD; requires
+    vitamin B6 cofactor)
+  - GABA-A (ionotropic Cl- channel): fast IPSPs; benzodiazepines increase
+    frequency of opening, barbiturates increase duration
+  - GABA-B (metabotropic, Gi): opens K+ channels; slow inhibition; baclofen
+
+GLUTAMATE
+  - PRIMARY EXCITATORY neurotransmitter of the CNS; most abundant in the brain
+  - AMPA receptors: fast excitatory transmission (Na+/K+ permeable)
+  - NMDA receptors: Na+/K+/Ca2+ permeable; voltage-dependent Mg2+ block requires
+    BOTH glutamate binding AND depolarization; critical for long-term potentiation
+    (learning and memory)
+  - Excess glutamate causes EXCITOTOXICITY: Ca2+ overload -> neuronal death;
+    implicated in stroke and neurodegenerative disease
+
+[Page 6] THE NEUROMUSCULAR JUNCTION (NMJ)
+
+The NMJ is a specialized synapse between a motor neuron and a skeletal muscle
+fiber — the best-characterized chemical synapse.
+
+STRUCTURE
+  - Motor neuron terminal sits on the MOTOR END PLATE of the muscle fiber
+  - Postsynaptic membrane has JUNCTIONAL FOLDS concentrating ACh receptors
+  - Cleft contains acetylcholinesterase (AChE) anchored to the basal lamina
+
+TRANSMISSION
+1. AP arrives at motor neuron terminal
+2. Voltage-gated Ca2+ channels open; Ca2+ enters
+3. ACh vesicles fuse and release ACh (quantal release)
+4. ACh binds NICOTINIC receptors (Na+/K+ channels) on motor end plate
+5. Na+ influx produces END-PLATE POTENTIAL (EPP) — a large, always-suprathreshold
+   EPSP (safety margin: far more ACh released than minimum needed)
+6. Muscle fiber AP propagates along sarcolemma and T-tubules, triggering
+   excitation-contraction coupling
+7. AChE rapidly degrades ACh, terminating the signal
+
+CLINICAL CORRELATIONS
+  - MYASTHENIA GRAVIS: autoimmune antibodies against nicotinic receptors; fatigable
+    weakness; treated with AChE inhibitors (pyridostigmine)
+  - BOTULINUM TOXIN: cleaves SNARE proteins; prevents ACh release; flaccid paralysis
+  - ORGANOPHOSPHATES: irreversibly inhibit AChE; ACh accumulates; cholinergic crisis
+
+[Page 7] COMMON MISCONCEPTIONS IN NEUROTRANSMISSION
+
+1. "The nerve impulse travels across the synapse."
+   WRONG. The AP stops at the presynaptic terminal. Chemical neurotransmitter
+   crosses the cleft. A new electrical event is generated postsynaptically.
+   Conversion: electrical -> chemical -> electrical.
+
+2. "EPSPs are action potentials."
+   WRONG. EPSPs are graded, local, decremental. APs are all-or-none and
+   propagated. EPSPs may summate to CAUSE an AP but are not themselves APs.
+
+3. "Inhibitory neurotransmitters always inhibit."
+   OVERSIMPLIFIED. The effect depends on the RECEPTOR. ACh is excitatory at
+   nicotinic receptors but inhibitory at M2 muscarinic receptors (slows heart).
+
+4. "Dopamine is the pleasure neurotransmitter."
+   OVERSIMPLIFIED. Dopamine mediates reward prediction, motivation, motor control,
+   and cognition. Nigrostriatal loss causes Parkinson disease (motor), not anhedonia.
+
+5. "Serotonin is made in the brain."
+   MISLEADING. ~90-95% is in GI enterochromaffin cells. CNS serotonin (~5-10%)
+   is a separate pool; serotonin does not cross the blood-brain barrier.
+
+6. "Refractory period means the neuron is resting."
+   WRONG. During the absolute refractory period, Na+ channels are inactivated —
+   the neuron is not idle; its channels physically cannot reopen.
+
+7. "GABA and glutamate are only in the brain."
+   WRONG. Glutamate is the most abundant amino acid in the body. GABA is found
+   in peripheral tissues including the pancreas and GI tract.
+
+8. "Myelin speeds conduction by making the signal stronger."
+   WRONG. Myelin enables saltatory conduction — the AP jumps between nodes.
+   Signal amplitude is unchanged (all-or-none); velocity increases because
+   depolarization skips insulated internodal segments.

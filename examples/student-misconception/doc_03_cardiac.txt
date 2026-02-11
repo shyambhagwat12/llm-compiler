@@ -1,0 +1,272 @@
+[Page 1] THE CARDIAC CYCLE — OVERVIEW
+
+The cardiac cycle is the complete sequence of events from one heartbeat to the
+next. It consists of SYSTOLE (contraction) and DIASTOLE (relaxation). At a resting
+heart rate of 75 bpm, one cycle lasts ~0.8 seconds: systole ~0.3s, diastole ~0.5s.
+
+CRITICAL CONCEPT: Diastole is NOT merely passive relaxation. Early diastole
+involves active energy-dependent calcium reuptake into the sarcoplasmic reticulum
+via SERCA2a pumps. Impaired active relaxation (diastolic dysfunction) causes
+heart failure with preserved ejection fraction (HFpEF).
+
+THE CARDIAC CYCLE HAS SEVEN PHASES:
+  1. Atrial systole (atrial contraction)
+  2. Isovolumetric contraction
+  3. Rapid ventricular ejection
+  4. Reduced ventricular ejection
+  5. Isovolumetric relaxation
+  6. Rapid ventricular filling
+  7. Reduced ventricular filling (diastasis)
+
+[Page 2] PHASES 1-4: CONTRACTION AND EJECTION
+
+PHASE 1: ATRIAL SYSTOLE (the "atrial kick")
+The atria contract, pushing the final 15-25% of blood into the ventricles. At
+rest, atrial contraction contributes ~20% of ventricular filling. At high heart
+rates, it becomes critical (up to 40%) because diastole shortens. Loss of the
+atrial kick (as in atrial fibrillation) reduces cardiac output by 15-25%.
+  - AV valves (mitral and tricuspid): OPEN
+  - Semilunar valves (aortic and pulmonic): CLOSED
+  - ECG: P wave (atrial depolarization) precedes atrial contraction
+
+PHASE 2: ISOVOLUMETRIC CONTRACTION
+Ventricles begin to contract (following the QRS complex). When ventricular
+pressure exceeds atrial pressure, AV valves CLOSE, producing the first heart
+sound (S1). ALL FOUR VALVES ARE CLOSED. Volume stays constant while pressure
+rises steeply. Duration: ~50 ms.
+
+COMMON MISCONCEPTION: S1 is NOT caused by valves "slamming shut." S1 results
+from vibrations of valve leaflets, chordae tendineae, ventricular walls, and
+the blood column when AV valves close abruptly against rising pressure.
+
+PHASE 3: RAPID VENTRICULAR EJECTION
+When ventricular pressure exceeds aortic/pulmonary artery pressure, semilunar
+valves OPEN. ~70% of stroke volume is ejected during this phase.
+  - AV valves: CLOSED. Semilunar valves: OPEN.
+  - ECG: occurs during the ST segment
+
+PHASE 4: REDUCED VENTRICULAR EJECTION
+Ejection slows as the ventricle repolarizes. The remaining ~30% of stroke volume
+is ejected. Ventricular pressure begins falling below aortic pressure, but blood
+continues forward due to momentum. ECG: T wave occurs during this phase.
+
+[Page 3] PHASES 5-7: RELAXATION AND FILLING
+
+PHASE 5: ISOVOLUMETRIC RELAXATION
+When ventricular pressure falls below aortic pressure, the aortic valve CLOSES,
+producing the second heart sound (S2). Brief backflow against the closing valve
+creates the DICROTIC NOTCH on the aortic pressure tracing. ALL FOUR VALVES ARE
+CLOSED. Volume is constant while pressure falls. Duration: ~80 ms.
+
+S2 SPLITTING: The aortic valve normally closes BEFORE the pulmonic valve. During
+inspiration, increased venous return prolongs right ventricular ejection, delaying
+pulmonic closure. This physiologic splitting (A2 before P2) widens on inspiration.
+
+PHASE 6: RAPID VENTRICULAR FILLING
+When ventricular pressure falls below atrial pressure, AV valves OPEN. ~70-80%
+of ventricular filling occurs passively here. The third heart sound (S3) may
+occur — normal in children and young adults, but pathological in older adults
+(suggests volume overload or ventricular dilation).
+
+PHASE 7: REDUCED VENTRICULAR FILLING (DIASTASIS)
+Filling slows as atrial-ventricular pressures equilibrate. Contributes minimally
+at normal heart rates; nearly eliminated at high heart rates.
+
+A fourth heart sound (S4) occurs just before S1 — caused by atrial contraction
+against a stiff ventricle. S4 is ALWAYS pathological (ventricular hypertrophy,
+ischemia). S4 is ABSENT in atrial fibrillation (no organized atrial contraction).
+
+VALVE TIMING SUMMARY:
+  AV valves OPEN:  during filling and atrial systole
+  AV valves CLOSE: onset of isovolumetric contraction (produces S1)
+  Semilunar OPEN:  onset of ejection
+  Semilunar CLOSE: onset of isovolumetric relaxation (produces S2)
+
+COMMON MISCONCEPTION: AV and semilunar valves are NEVER open at the same time
+in normal physiology. Isovolumetric phases (all valves closed) always separate
+filling from ejection.
+
+[Page 4] CARDIAC OUTPUT AND ITS DETERMINANTS
+
+CARDIAC OUTPUT (CO) = HEART RATE (HR) x STROKE VOLUME (SV)
+Normal resting CO: ~5 L/min. During exercise: 20-35 L/min.
+
+HEART RATE REGULATION:
+  - Sympathetic (norepinephrine, beta-1 receptors): increases HR
+  - Parasympathetic (acetylcholine, M2 receptors): decreases HR
+  - At rest, vagal tone dominates — resting HR (~70 bpm) is slower than the
+    intrinsic SA node rate (~100 bpm)
+
+STROKE VOLUME depends on three factors: PRELOAD, AFTERLOAD, CONTRACTILITY.
+
+PRELOAD — the degree of myocyte stretch at end-diastole. Clinically approximated
+by end-diastolic volume (EDV), central venous pressure (CVP), or pulmonary
+capillary wedge pressure (PCWP). Determinants: venous return, atrial contraction,
+ventricular compliance, heart rate (shorter diastole = less filling = lower preload).
+
+COMMON MISCONCEPTION: Preload is NOT the same as blood volume. Preload is
+wall stress at end-diastole. A patient can have high blood volume but low preload
+(blood pooling in capacitance veins) or normal blood volume but high preload
+(fluid redistribution in heart failure).
+
+AFTERLOAD — the resistance the ventricle must overcome to eject blood. For the
+left ventricle: systemic vascular resistance (SVR). For the right ventricle:
+pulmonary vascular resistance (PVR). Determinants: arterial blood pressure,
+arteriolar tone, aortic compliance, wall thickness and radius (Laplace's law).
+
+LAPLACE'S LAW: Wall stress = (Pressure x Radius) / (2 x Wall Thickness)
+This is why ventricular hypertrophy compensates for chronic pressure overload.
+
+CRITICAL DISTINCTION — PRELOAD vs AFTERLOAD:
+  Preload = stretch BEFORE contraction (end-diastolic, a VOLUME concept)
+  Afterload = resistance DURING contraction (systolic, a PRESSURE concept)
+  Preload determines HOW MUCH the ventricle ejects.
+  Afterload determines HOW HARD the ventricle must work to eject.
+
+[Page 5] CONTRACTILITY AND THE FRANK-STARLING MECHANISM
+
+CONTRACTILITY (INOTROPY) — intrinsic contraction strength independent of preload
+and afterload. Reflects intracellular calcium availability and sensitivity.
+  Positive inotropes: sympathetic stimulation, digoxin, increased Ca2+
+  Negative inotropes: heart failure, acidosis, hypoxia, beta-blockers, non-DHP
+    calcium channel blockers (verapamil, diltiazem)
+
+THE FRANK-STARLING LAW: Within physiologic limits, contraction force is directly
+proportional to end-diastolic fiber length (preload). The more the ventricle
+fills, the more forcefully it contracts. This is an INTRINSIC property of cardiac
+muscle — no neural or hormonal input required.
+
+MECHANISM: Increased sarcomere stretch optimizes actin-myosin overlap, increases
+troponin C calcium sensitivity, and enhances sarcoplasmic reticulum Ca2+ release.
+
+THE STARLING CURVE:
+  - X-axis: EDV (preload). Y-axis: SV (or CO).
+  - Upward shift = increased contractility (sympathetic stimulation)
+  - Downward shift = decreased contractility (heart failure)
+
+CLINICAL SIGNIFICANCE: The Frank-Starling mechanism explains why increased venous
+return automatically increases CO (exercise), and why the two ventricles maintain
+equal output. In heart failure, patients operate on a flattened curve — further
+preload increases cause congestion without improving output.
+
+COMMON MISCONCEPTION: Frank-Starling does NOT mean "more volume always equals
+more output." On a failing heart curve, the plateau is reached at lower volumes.
+Beyond a certain point, additional preload causes pulmonary/peripheral edema
+WITHOUT improving output. Extreme overstretching actually DECREASES force.
+
+[Page 6] BLOOD PRESSURE REGULATION — NEURAL MECHANISMS
+
+ARTERIAL BLOOD PRESSURE = CO x SVR
+MAP (Mean Arterial Pressure) = Diastolic + 1/3(Systolic - Diastolic)
+Normal BP: ~120/80 mmHg. Normal MAP: ~93 mmHg.
+
+THE BARORECEPTOR REFLEX (short-term, second-to-second regulation)
+
+Baroreceptors are stretch-sensitive mechanoreceptors in:
+  - Carotid sinus (glossopharyngeal nerve, CN IX)
+  - Aortic arch (vagus nerve, CN X)
+
+When BP INCREASES: baroreceptors fire more -> NTS in medulla -> activates
+parasympathetic, inhibits sympathetic -> decreased HR, contractility,
+vasodilation -> BP decreases toward normal.
+
+When BP DECREASES: baroreceptors fire less -> reduced parasympathetic, increased
+sympathetic -> increased HR, contractility, vasoconstriction -> BP increases.
+
+IMPORTANT: Baroreceptors RESET over 1-2 days to chronically elevated pressures.
+The baroreflex CANNOT prevent chronic hypertension — it regulates around a new
+set point. Long-term BP is controlled by the kidneys.
+
+COMMON MISCONCEPTION: Baroreceptors do NOT detect absolute BP values. They sense
+the RATE OF CHANGE and DEGREE OF STRETCH. They respond most to pulsatile changes,
+so a wide pulse pressure activates them more than a steady pressure at the same
+mean value.
+
+[Page 7] BLOOD PRESSURE REGULATION — HORMONAL AND RENAL MECHANISMS
+
+RAAS (intermediate-term, hours to days):
+Decreased renal perfusion -> renin release -> angiotensinogen to Ang I -> ACE
+converts to Ang II -> vasoconstriction + aldosterone release + ADH release +
+Na+ reabsorption + thirst. Net: increased SVR and blood volume -> increased BP.
+
+ADH / VASOPRESSIN (minutes to hours):
+Released from posterior pituitary in response to increased osmolality or decreased
+blood volume. V2 receptors: water reabsorption in collecting ducts. V1 receptors:
+vasoconstriction at high concentrations.
+
+ANP and BNP (counter-regulatory):
+ANP from atria (atrial stretch), BNP from ventricles (wall stress). Both promote
+natriuresis and vasodilation, opposing RAAS. BNP is a clinical biomarker for
+heart failure severity.
+
+LONG-TERM: RENAL PRESSURE NATRIURESIS (days to weeks):
+The kidneys are the ultimate long-term BP regulators. Increased BP -> increased
+sodium/water excretion -> decreased blood volume. Decreased BP -> sodium/water
+retention -> increased volume. This sets the chronic BP set point.
+
+[Page 8] ECG CORRELATION WITH MECHANICAL EVENTS
+
+The ECG records ELECTRICAL activity. Mechanical events follow after a brief
+electromechanical coupling delay.
+
+P WAVE — atrial depolarization
+  Mechanical: atrial contraction (~30-50 ms delay). Late diastole.
+  AV valves open, semilunar valves closed.
+
+PR INTERVAL — AV node conduction delay (normal: 120-200 ms)
+  Allows atrial contraction to complete before ventricular contraction.
+  Prolonged PR = first-degree heart block.
+
+QRS COMPLEX — ventricular depolarization (normal: < 120 ms)
+  Mechanical: isovolumetric contraction, AV valves close (S1).
+
+ST SEGMENT — plateau phase of ventricular repolarization
+  Mechanical: ventricular ejection. Normally isoelectric.
+  ST elevation/depression indicates ischemia or infarction.
+
+T WAVE — ventricular repolarization
+  Mechanical: reduced ejection. Semilunar valves close near T wave end (S2).
+
+QT INTERVAL — total ventricular electrical activity
+  Normal QTc: < 440 ms (males), < 460 ms (females).
+  Prolonged QT -> risk of torsades de pointes -> ventricular fibrillation.
+  Causes: hypokalemia, hypomagnesemia, many medications.
+
+COMMON MISCONCEPTION: The ECG does NOT show contraction. A patient can have
+normal ECG but no mechanical output — PULSELESS ELECTRICAL ACTIVITY (PEA), a
+medical emergency. Always correlate ECG with pulse and blood pressure.
+
+[Page 9] COMMON MISCONCEPTIONS — SUMMARY
+
+1. "DIASTOLE IS PASSIVE RELAXATION"
+   FALSE. Early diastole requires active ATP-dependent calcium reuptake via
+   SERCA2a. Impaired relaxation causes ~50% of heart failure cases (HFpEF).
+
+2. "PRELOAD AND AFTERLOAD ARE JUST VOLUME AND PRESSURE"
+   OVERSIMPLIFIED. Preload is end-diastolic wall stress (depends on volume AND
+   compliance). Afterload is systolic wall stress (depends on pressure AND wall
+   thickness/radius per Laplace's law).
+
+3. "HEART VALVES MAKE SOUNDS BY SLAMMING SHUT"
+   MISLEADING. Heart sounds arise from vibrations of blood, leaflets, chordae,
+   and ventricular walls during abrupt valve closure — not physical impact.
+
+4. "AV AND SEMILUNAR VALVES CAN BE OPEN SIMULTANEOUSLY"
+   FALSE in normal physiology. Isovolumetric phases (all valves closed) always
+   separate filling from ejection.
+
+5. "MORE PRELOAD ALWAYS MEANS MORE CARDIAC OUTPUT"
+   FALSE. Frank-Starling curve has a plateau. In heart failure, additional
+   preload causes congestion without improving output.
+
+6. "THE BARORECEPTOR REFLEX CONTROLS LONG-TERM BLOOD PRESSURE"
+   FALSE. Baroreceptors reset in 1-2 days. Long-term BP is controlled by the
+   kidneys through pressure natriuresis and RAAS.
+
+7. "THE ECG SHOWS CARDIAC CONTRACTION"
+   FALSE. ECG shows electrical activity only. Pulseless electrical activity (PEA)
+   proves normal ECG patterns can exist without effective contraction.
+
+8. "S3 AND S4 ARE BOTH ALWAYS PATHOLOGICAL"
+   FALSE. S3 is physiologic in children/young adults. S4, however, is ALWAYS
+   pathological and indicates reduced ventricular compliance.

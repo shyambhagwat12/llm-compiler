@@ -1,0 +1,105 @@
+[Page 1] CONTRACT LAW — FORMATION AND ENFORCEABILITY
+
+A valid contract requires four elements: (1) offer, (2) acceptance,
+(3) consideration, and (4) mutual assent (meeting of the minds).
+
+OFFER
+An offer is a manifestation of willingness to enter into a bargain, made so
+that another person is justified in understanding that assent is invited and
+will conclude the bargain. (Restatement (Second) of Contracts § 24)
+
+Requirements:
+  - Must be communicated to the offeree
+  - Must contain definite and certain terms
+  - Must show intent to be bound (objective test, not subjective)
+
+Advertisements are generally NOT offers — they are invitations to negotiate.
+Exception: An advertisement can be an offer if it is definite, leaves nothing
+open for negotiation, and makes clear who can accept (Lefkowitz v. Great
+Minneapolis Surplus Store).
+
+ACCEPTANCE
+Acceptance must be a mirror image of the offer (common law mirror image rule).
+Any change in terms is a counteroffer, not an acceptance.
+Exception under UCC § 2-207: Between merchants, additional terms in acceptance
+become part of the contract UNLESS they materially alter it.
+
+Acceptance is effective upon dispatch (mailbox rule), while revocation is
+effective upon receipt.
+
+[Page 2] CONSIDERATION
+
+Consideration requires a bargained-for exchange of legal value. Each party must
+give something of value OR forbear from exercising a legal right.
+
+What IS consideration:
+  - A promise to do something you're not already obligated to do
+  - A promise to refrain from doing something you have a legal right to do
+    (Hamer v. Sidway — uncle promised nephew $5000 to refrain from drinking)
+  - Mutual promises (bilateral contract)
+
+What is NOT consideration:
+  - Past consideration (something already done before the promise)
+  - Illusory promises ("I'll buy if I feel like it")
+  - Pre-existing duty (doing what you're already legally obligated to do)
+  - Moral obligation alone (except in limited jurisdictions)
+
+PROMISSORY ESTOPPEL (substitute for consideration):
+When there is no consideration but:
+  1. A clear and definite promise was made
+  2. The promisor expected reliance
+  3. The promisee actually relied to their detriment
+  4. Injustice can only be avoided by enforcing the promise
+(Restatement (Second) of Contracts § 90)
+
+[Page 3] DEFENSES TO ENFORCEMENT
+
+STATUTE OF FRAUDS — Certain contracts MUST be in writing:
+  - Marriage (prenuptial agreements)
+  - Contracts not performable within one year
+  - Land/real property interests
+  - Executor/administrator promises to pay estate debts
+  - Goods over $500 (UCC § 2-201)
+  - Suretyship (promise to pay another's debt)
+Mnemonic: MY LEGS
+
+DURESS: Contract is voidable if assent was obtained through:
+  - Physical compulsion (void, not just voidable)
+  - Improper threat that leaves no reasonable alternative (economic duress)
+
+UNCONSCIONABILITY (UCC § 2-302):
+  - Procedural: unfair bargaining process (no meaningful choice)
+  - Substantive: unfair terms (unreasonably favorable to one party)
+  - Courts may refuse to enforce, or enforce without the unconscionable term
+
+MISTAKE:
+  - Mutual mistake: Both parties mistaken about a basic assumption →
+    voidable by adversely affected party (Sherwood v. Walker — pregnant cow)
+  - Unilateral mistake: Generally NOT grounds for avoidance unless the
+    other party knew or should have known of the mistake
+
+[Page 4] REMEDIES FOR BREACH
+
+EXPECTATION DAMAGES (default remedy):
+Put the non-breaching party in the position they would have been in if the
+contract had been performed. Formula: lost value + incidental damages +
+consequential damages - costs avoided - losses avoided.
+
+Consequential damages must be foreseeable at time of contract formation
+(Hadley v. Baxendale).
+
+RELIANCE DAMAGES:
+Put the non-breaching party in the position they were in before the contract.
+Used when expectation damages are speculative.
+
+SPECIFIC PERFORMANCE:
+Court orders breaching party to perform. Available only when:
+  - Subject matter is unique (real property, rare goods)
+  - Money damages are inadequate
+  - NOT available for personal service contracts (13th Amendment concerns)
+
+LIQUIDATED DAMAGES:
+Pre-agreed damages in the contract. Enforceable if:
+  - Amount is reasonable estimate of anticipated harm
+  - Actual damages are difficult to calculate
+  - Not a penalty (punitive intent makes it unenforceable)

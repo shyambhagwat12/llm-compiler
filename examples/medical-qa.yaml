@@ -1,0 +1,41 @@
+name: "medical-qa"
+
+description: |
+  Answer medical knowledge questions accurately.
+  Cover topics like anatomy, pharmacology, pathology, and clinical medicine.
+  Provide clear explanations with relevant medical terminology.
+  Cite mechanisms of action, diagnostic criteria, or physiological processes where relevant.
+
+signature: "question -> explanation: str, answer: str"
+
+tools: []
+
+agent:
+  max_iterations: 3
+
+dataset:
+  synthesis:
+    count: 20
+    diversity:
+      dimensions:
+        - "topic: anatomy, pharmacology, pathology, physiology, clinical_medicine"
+        - "difficulty: basic, intermediate, advanced"
+    edge_cases:
+      - "drug interactions"
+      - "rare conditions"
+      - "contraindications"
+
+metric:
+  type: "llm_judge"
+  judge_model: "anthropic/claude-sonnet-4-20250514"
+  criteria: "medical accuracy of the answer, correct use of terminology, and clarity of explanation"
+  threshold: 0.7
+
+optimization:
+  optimizer: "BootstrapFewShot"
+  rounds: 5
+  population_size: 3
+
+target:
+  type: "cloud"
+  model: "gemini/gemini-2.5-flash-lite"

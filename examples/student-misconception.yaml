@@ -1,0 +1,90 @@
+name: "student-misconception"
+
+description: |
+  3-stage pipeline for detecting misconceptions and correct facts in student work.
+
+  Stage 1 (CLASSIFY): Bloom L1 triage — classify each claim as correct, misconception,
+  access_issue, or not_covered.
+
+  Stage 2 (DIAGNOSE): Full semantic diagnostic — identify correct_facts[] and
+  misconceptions[] with citations and material support.
+
+  Stage 3 (FILTER): Validate and clean diagnostic output — fix quotes, line numbers,
+  remove false positives, ensure evidence integrity.
+
+  All inputs: source_document, micro_learnings, summary, student_document.
+
+signature: "source_document, micro_learnings, summary, student_document -> filtered_json: str"
+
+base_prompts_dir: "/Users/shyambhagwat/Documents/weeble/test/base-prompts"
+
+workspace: "student-misconception"
+
+agent:
+  mode: "direct"
+
+dataset:
+  synthesis:
+    count: 20
+    diversity:
+      dimensions:
+        - "document: doc_01_raas, doc_02_renal, doc_03_cardiac, doc_04_neuro, doc_05_endocrine, doc_06_respiratory, doc_07_hematology, doc_08_immunology, doc_09_pharmacology, doc_10_electrolytes"
+        - "issue_type: wrong_mechanism, confused_terminology, partial_truth, reversed_concepts, access_issue"
+        - "severity_mix: single_high, multiple_low, mixed_severity"
+      enforce_distribution: true
+      min_per_document: 2
+    edge_cases:
+      - "student is mostly correct with one subtle error"
+      - "pure access problem — vague or blank response"
+      - "student uses correct terms but wrong context"
+      - "paraphrasing that looks wrong but is semantically correct (should NOT be flagged)"
+
+metric:
+  type: "llm_judge_rich"
+  judge_model: "anthropic/claude-sonnet-4-20250514"
+  criteria: |
+    Parse the output JSON. Evaluate:
+    1. JSON is valid and matches the required schema
+    2. Each item has verbatim student_evidence.quote from the student_document
+    3. location_hint correctly points to where the quote appears
+    4. material_support references actual content from the source document / micro-learnings / summary
+    5. No false positives (correct statements flagged as misconceptions)
+    6. No missed misconceptions (real errors not caught)
+    7. Severity and confidence are reasonable
+    CITATION ACCURACY is the primary signal. Wrong line numbers or fabricated quotes = score 0.
+    Score 0.0-1.0. Use feedback to explain what was wrong.
+  threshold: 0.6
+
+optimization:
+  stages:
+    - name: classify
+      seed_prompt: "classify.txt"
+      optimizer: "bootstrap_fewshot"
+      signature: "source_document, micro_learnings, summary, student_document -> classification_json: str"
+      metric:
+        type: "classify_accuracy"
+        threshold: 0.7
+      config:
+        max_bootstrapped_demos: 4
+        max_labeled_demos: 8
+
+    - name: diagnose
+      seed_prompt: "diagnoze.txt"
+      optimizer: "gepa_coding_agent"
+      signature: "source_document, micro_learnings, summary, student_document -> diagnostic_json: str"
+      config:
+        max_metric_calls: 100
+        reflection_model: "anthropic/claude-sonnet-4-20250514"
+        early_stop_patience: 5
+
+    - name: filter
+      seed_prompt: "filter.txt"
+      optimizer: "bootstrap_fewshot"
+      signature: "source_document, micro_learnings, summary, student_document, diagnostic_json -> filtered_json: str"
+      config:
+        max_bootstrapped_demos: 4
+        max_labeled_demos: 8
+
+target:
+  type: "cloud"
+  model: "gemini/gemini-2.5-flash"

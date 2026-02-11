@@ -1,0 +1,235 @@
+COAGULATION CASCADE & HEMOSTASIS
+Source Document for Medical Education
+
+========================================
+OVERVIEW
+========================================
+
+Hemostasis is the process that stops bleeding at a site of vascular injury
+while maintaining normal blood flow elsewhere. It involves the vascular
+endothelium, platelets, coagulation factors, and fibrinolytic proteins.
+Hemostasis is divided into primary hemostasis (platelet plug formation) and
+secondary hemostasis (fibrin stabilization via the coagulation cascade).
+These processes occur concurrently in vivo, not sequentially.
+
+Critical concept: platelets alone do NOT stop bleeding. The platelet plug
+from primary hemostasis will disintegrate without fibrin reinforcement from
+secondary hemostasis. Both systems are required.
+
+========================================
+SECTION 1: PRIMARY HEMOSTASIS
+========================================
+
+Primary hemostasis forms the initial platelet plug through three steps:
+adhesion, activation, and aggregation.
+
+Vascular injury triggers reflex vasoconstriction via smooth muscle
+contraction and endothelin-1, transiently reducing blood flow.
+
+--- Platelet Adhesion ---
+Endothelial damage exposes subendothelial collagen. Von Willebrand Factor
+(vWF) bridges collagen to the platelet receptor glycoprotein Ib (GPIb),
+tethering platelets to the vessel wall. vWF is essential for adhesion,
+not aggregation. Students frequently confuse GPIb (adhesion receptor)
+with GPIIb/IIIa (aggregation receptor) -- these are distinct.
+
+--- Platelet Activation ---
+Adhered platelets are activated by: collagen (via GPVI receptor), locally
+generated thrombin, ADP from dense granules of other platelets, and
+thromboxane A2 (TxA2) via COX-1. Activation causes shape change and
+degranulation, releasing alpha granule contents (fibrinogen, vWF, factor V)
+and dense granule contents (ADP, calcium, serotonin), amplifying the response.
+
+--- Platelet Aggregation ---
+GPIIb/IIIa undergoes a conformational change upon activation, enabling it
+to bind fibrinogen. Each fibrinogen molecule crosslinks two platelets,
+building the platelet plug.
+
+Key receptor summary:
+  GPIb -- adhesion (binds vWF)
+  GPVI -- activation (binds collagen)
+  GPIIb/IIIa -- aggregation (binds fibrinogen)
+
+========================================
+SECTION 2: SECONDARY HEMOSTASIS -- THE COAGULATION CASCADE
+========================================
+
+Coagulation factors (zymogens) are sequentially activated, culminating in
+fibrinogen-to-fibrin conversion. The cascade has three divisions: the
+extrinsic pathway, the intrinsic pathway, and the common pathway.
+
+--- The Extrinsic Pathway ---
+Initiated by tissue factor (TF / factor III / thromboplastin), a
+transmembrane protein on subendothelial cells not normally exposed to blood.
+Injury exposes TF, which binds factor VII forming the TF-VIIa complex,
+which activates factor X. The extrinsic pathway is "extrinsic" because TF
+comes from OUTSIDE the blood. It involves only one factor (VII) before
+reaching factor X and is the primary initiator of coagulation in vivo.
+
+--- The Intrinsic Pathway ---
+All components are WITHIN the blood. Factor XII (Hageman factor) is
+activated by contact with collagen or negatively charged surfaces:
+  XII -> XIIa -> XI -> XIa -> IX -> IXa
+  IXa + VIIIa (cofactor) = Tenase complex -> activates Factor X
+
+Mnemonic: 12, 11, 9, 8 (descending, skip 10).
+
+Misconception: Factor VIII is NOT an enzyme. It is a cofactor that
+accelerates IXa activity ~200,000-fold but has no catalytic activity
+itself. Similarly, factor V is a cofactor, not an enzyme.
+
+--- The Common Pathway ---
+Both pathways converge at factor X:
+  Xa + Va (cofactor) = Prothrombinase complex
+  Prothrombin (II) -> Thrombin (IIa)
+  Fibrinogen (I) -> Fibrin monomers -> spontaneous polymerization
+  Factor XIIIa (activated by thrombin) crosslinks fibrin covalently
+
+Without factor XIII, fibrin polymers rely on weak hydrogen bonds and are
+mechanically fragile.
+
+--- Role of Calcium (Factor IV) ---
+Ca2+ is required for the TF-VIIa complex, tenase complex (IXa+VIIIa),
+prothrombinase complex (Xa+Va), and factor XIII activation. Calcium enables
+coagulation factors to bind phospholipid surfaces on activated platelets via
+gamma-carboxyglutamate (Gla) residues. Calcium chelators (EDTA, citrate) in
+blood tubes prevent clotting by removing calcium.
+
+--- Role of Vitamin K ---
+Vitamin K is required for gamma-carboxylation of factors II, VII, IX, X
+(mnemonic: "1972" -- 10, 9, 7, 2) and anticoagulant proteins C and S.
+Without vitamin K, these factors are synthesized but nonfunctional --
+they cannot bind calcium or anchor to phospholipid surfaces.
+
+Warfarin inhibits vitamin K epoxide reductase (VKORC1), preventing vitamin K
+recycling. Warfarin does NOT directly inhibit clotting factors -- it prevents
+their proper post-translational modification.
+
+========================================
+SECTION 3: FIBRINOLYSIS
+========================================
+
+Fibrinolysis breaks down clots after tissue repair begins. Plasmin (from
+its zymogen plasminogen) degrades fibrin into fibrin degradation products
+(FDPs), including D-dimers. Tissue plasminogen activator (tPA) from
+endothelial cells converts plasminogen to plasmin, preferentially on fibrin
+surfaces, localizing lysis to the clot.
+
+Elevated D-dimers indicate simultaneous clot formation AND breakdown --
+sensitive but not specific for thrombosis.
+
+Regulators: alpha-2-antiplasmin (inactivates free plasmin), PAI-1 (inhibits
+tPA), TAFI (removes plasminogen-binding lysine residues from fibrin).
+
+========================================
+SECTION 4: NATURAL ANTICOAGULATION MECHANISMS
+========================================
+
+--- Antithrombin III (AT-III) ---
+A serpin that inactivates thrombin, Xa, IXa, XIa, and XIIa. Heparin
+enhances its activity ~1000-fold. Heparin does NOT directly inhibit
+clotting factors -- it works THROUGH antithrombin. Antithrombin-deficient
+patients respond poorly to heparin.
+
+--- Protein C / Protein S ---
+Thrombin bound to thrombomodulin on intact endothelium activates protein C.
+Activated protein C (APC) + cofactor protein S inactivate factors Va and
+VIIIa, slowing thrombin generation. Both are vitamin K-dependent, so
+warfarin initiation can paradoxically cause transient hypercoagulability:
+protein C (half-life ~8h) depletes faster than procoagulant factors
+(factor II half-life ~60h). This is why heparin bridges warfarin initiation.
+
+Factor V Leiden: a mutation making factor V resistant to APC cleavage,
+the most common inherited thrombophilia.
+
+--- Tissue Factor Pathway Inhibitor (TFPI) ---
+Inhibits the TF-VIIa-Xa complex, shutting down the extrinsic pathway after
+initial factor Xa generation. Sustained coagulation requires amplification
+through the intrinsic pathway (IXa-VIIIa tenase complex).
+
+========================================
+SECTION 5: LABORATORY TESTS -- PT/INR vs aPTT
+========================================
+
+--- Prothrombin Time (PT) and INR ---
+PT measures the EXTRINSIC + COMMON pathways. Tissue factor and calcium are
+added to citrated plasma; time to clot is measured.
+Factors tested: VII, X, V, II, I.
+INR standardizes PT across laboratories: INR = (Patient PT / Normal PT)^ISI.
+Prolonged by: warfarin, vitamin K deficiency, liver disease, DIC, isolated
+factor VII deficiency (prolongs PT ONLY, not aPTT).
+
+--- Activated Partial Thromboplastin Time (aPTT) ---
+aPTT measures the INTRINSIC + COMMON pathways. A contact activator (kaolin),
+phospholipid, and calcium are added. No tissue factor is used.
+Factors tested: XII, XI, IX, VIII, X, V, II, I.
+Prolonged by: heparin, hemophilia A (VIII deficiency), hemophilia B (IX
+deficiency), factor XI/XII deficiency, DIC, lupus anticoagulant (prolongs
+aPTT in vitro but causes THROMBOSIS in vivo).
+
+  Test     Pathway Measured        Monitored Drug   Key Factors
+  PT/INR   Extrinsic + Common      Warfarin         VII, X, V, II, I
+  aPTT     Intrinsic + Common      Heparin          XII, XI, IX, VIII, X, V, II, I
+
+A common pathway factor deficiency (X, V, II, fibrinogen) prolongs BOTH tests.
+
+========================================
+SECTION 6: DISSEMINATED INTRAVASCULAR COAGULATION (DIC)
+========================================
+
+DIC is widespread, uncontrolled coagulation cascade activation causing
+simultaneous thrombosis and hemorrhage. It is always secondary to:
+sepsis (most common), trauma, obstetric complications (amniotic fluid
+embolism, placental abruption), malignancy, or transfusion reactions.
+
+Mechanism: systemic tissue factor release triggers widespread coagulation.
+Microthrombi consume platelets and factors, causing bleeding diathesis.
+Simultaneously, microthrombi cause ischemic organ damage. The paradox of
+DIC: clotting in the microvasculature AND bleeding from wounds.
+
+Lab findings: low platelets, prolonged PT and aPTT, low fibrinogen,
+elevated D-dimers/FDPs, schistocytes on peripheral smear.
+
+Management: treat the underlying cause. Supportive: platelet transfusion,
+FFP (replace factors), cryoprecipitate (if fibrinogen critically low).
+
+========================================
+SECTION 7: COMMON MISCONCEPTIONS
+========================================
+
+1. "Platelets alone stop bleeding." FALSE -- without fibrin from
+   secondary hemostasis, the platelet plug disintegrates.
+
+2. "The intrinsic pathway is the main pathway in vivo." MISLEADING --
+   the extrinsic pathway (tissue factor) is the primary initiator; the
+   intrinsic pathway is an amplification loop.
+
+3. "Factor VIII is in the extrinsic pathway." WRONG -- it is a cofactor
+   in the INTRINSIC pathway. Hemophilia A prolongs aPTT, not PT.
+
+4. "PT measures the intrinsic pathway." WRONG -- PT measures the
+   EXTRINSIC + common pathways. aPTT measures the INTRINSIC + common.
+
+5. "Heparin directly inhibits thrombin." WRONG -- heparin potentiates
+   antithrombin III; without AT-III, heparin has no effect.
+
+6. "Warfarin destroys clotting factors." WRONG -- it prevents synthesis
+   of functional factors by blocking vitamin K recycling.
+
+7. "In DIC, the patient is only bleeding." WRONG -- DIC involves both
+   microvascular thrombosis and hemorrhage simultaneously.
+
+8. "Vitamin K-dependent factors are only procoagulant." WRONG --
+   proteins C and S are anticoagulant and vitamin K-dependent.
+
+9. "Prolonged aPTT always means bleeding risk." NOT NECESSARILY --
+   factor XII deficiency and lupus anticoagulant prolong aPTT without
+   causing bleeding (lupus anticoagulant causes thrombosis).
+
+10. "Fibrinogen is only in secondary hemostasis." INCOMPLETE -- it is
+    also the GPIIb/IIIa ligand for platelet aggregation in primary
+    hemostasis.
+
+========================================
+END OF DOCUMENT
+========================================

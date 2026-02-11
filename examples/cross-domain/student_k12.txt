@@ -1,0 +1,26 @@
+Student Lab Report (8th Grade Biology, transcribed):
+
+"Photosynthesis and Cellular Respiration
+
+Photosynthesis happens in the mitochondria of plant cells. The plant takes
+in carbon dioxide and water, and the chlorophyll uses sunlight to turn them
+into glucose and oxygen. The oxygen comes from breaking apart the CO₂
+molecules.
+
+The Calvin cycle is the part that needs light. It happens in the thylakoid
+membranes where chlorophyll captures sunlight and uses it to fix carbon
+dioxide into glucose.
+
+Cellular respiration is kind of the opposite. It happens in the chloroplasts
+and breaks down glucose to make energy. The first step, glycolysis, happens
+in the mitochondria and splits glucose into pyruvate. Then the Krebs cycle
+makes most of the ATP — about 34 ATP molecules. The electron transport chain
+just makes a couple more ATP at the end.
+
+The CO₂ we breathe out comes from glycolysis when glucose is split apart.
+
+Plants only do photosynthesis and animals only do cellular respiration. That's
+why plants give off oxygen and animals give off carbon dioxide. At night,
+plants don't do anything because there's no light.
+
+Total ATP from one glucose is about 36, mostly from the Krebs cycle."
